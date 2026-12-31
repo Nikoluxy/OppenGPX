@@ -1,0 +1,8166 @@
+{
+  "dataVersion": "2026-12-06",
+  "formatVersion": 6,
+  "provinces": [
+    {
+      "code": "TR-01",
+      "plate": 1,
+      "nameTr": "Adana",
+      "nameEn": "Adana",
+      "file": "tr-01-adana.ogpx",
+      "bytes": 7974469,
+      "sha256": "547a1ee4b0a73b5acfa2e17b80a937b0ada061f436ee39c2dd2dddb0cd94180d",
+      "bbox": [
+        34.779454,
+        36.539895,
+        36.409135,
+        38.401196
+      ],
+      "dataVersion": "2026-12-06",
+      "nodeCount": 102692,
+      "edgeCount": 142671,
+      "componentCount": 9,
+      "largestComponentId": 0,
+      "components": [
+        {
+          "id": 0,
+          "nodes": 101344,
+          "edges": 140917,
+          "lengthKm": 18685.636
+        },
+        {
+          "id": 1,
+          "nodes": 942,
+          "edges": 1278,
+          "lengthKm": 61.542
+        },
+        {
+          "id": 2,
+          "nodes": 66,
+          "edges": 71,
+          "lengthKm": 36.279
+        },
+        {
+          "id": 3,
+          "nodes": 90,
+          "edges": 101,
+          "lengthKm": 32.994
+        },
+        {
+          "id": 4,
+          "nodes": 51,
+          "edges": 61,
+          "lengthKm": 25.283
+        },
+        {
+          "id": 5,
+          "nodes": 96,
+          "edges": 133,
+          "lengthKm": 21.532
+        },
+        {
+          "id": 6,
+          "nodes": 39,
+          "edges": 39,
+          "lengthKm": 14.876
+        },
+        {
+          "id": 7,
+          "nodes": 26,
+          "edges": 30,
+          "lengthKm": 8.538
+        },
+        {
+          "id": 8,
+          "nodes": 38,
+          "edges": 41,
+          "lengthKm": 6.544
+        }
+      ]
+    },
+    {
+      "code": "TR-02",
+      "plate": 2,
+      "nameTr": "Adıyaman",
+      "nameEn": "Adiyaman",
+      "file": "tr-02-adiyaman.ogpx",
+      "bytes": 3344821,
+      "sha256": "25da25fdd712f1ed9836466b7b136243ac5b735bb8556258838b9e70e8a41750",
+      "bbox": [
+        37.437068,
+        37.41428,
+        39.253644,
+        38.201473
+      ],
+      "dataVersion": "2026-12-06",
+      "nodeCount": 39348,
+      "edgeCount": 49711,
+      "componentCount": 14,
+      "largestComponentId": 0,
+      "components": [
+        {
+          "id": 0,
+          "nodes": 38396,
+          "edges": 48629,
+          "lengthKm": 11900.786
+        },
+        {
+          "id": 1,
+          "nodes": 302,
+          "edges": 353,
+          "lengthKm": 112.959
+        },
+        {
+          "id": 2,
+          "nodes": 114,
+          "edges": 137,
+          "lengthKm": 38.188
+        },
+        {
+          "id": 3,
+          "nodes": 74,
+          "edges": 84,
+          "lengthKm": 35.051
+        },
+        {
+          "id": 4,
+          "nodes": 86,
+          "edges": 102,
+          "lengthKm": 26.887
+        },
+        {
+          "id": 5,
+          "nodes": 54,
+          "edges": 58,
+          "lengthKm": 22.471
+        },
+        {
+          "id": 6,
+          "nodes": 42,
+          "edges": 49,
+          "lengthKm": 16.645
+        },
+        {
+          "id": 7,
+          "nodes": 63,
+          "edges": 67,
+          "lengthKm": 13.808
+        },
+        {
+          "id": 8,
+          "nodes": 45,
+          "edges": 48,
+          "lengthKm": 12.192
+        },
+        {
+          "id": 9,
+          "nodes": 56,
+          "edges": 61,
+          "lengthKm": 10.938
+        },
+        {
+          "id": 10,
+          "nodes": 35,
+          "edges": 37,
+          "lengthKm": 8.679
+        },
+        {
+          "id": 11,
+          "nodes": 26,
+          "edges": 31,
+          "lengthKm": 7.63
+        },
+        {
+          "id": 12,
+          "nodes": 27,
+          "edges": 27,
+          "lengthKm": 6.564
+        },
+        {
+          "id": 13,
+          "nodes": 28,
+          "edges": 28,
+          "lengthKm": 5.152
+        }
+      ]
+    },
+    {
+      "code": "TR-03",
+      "plate": 3,
+      "nameTr": "Afyonkarahisar",
+      "nameEn": "Afyonkarahisar",
+      "file": "tr-03-afyonkarahisar.ogpx",
+      "bytes": 5021128,
+      "sha256": "e36fccf43e5af4c2447eb55b07d066499f8be221f8f81202c45dcda37ae3e3a2",
+      "bbox": [
+        29.668418,
+        37.794926,
+        31.73062,
+        39.251915
+      ],
+      "dataVersion": "2026-12-06",
+      "nodeCount": 61783,
+      "edgeCount": 84904,
+      "componentCount": 16,
+      "largestComponentId": 0,
+      "components": [
+        {
+          "id": 0,
+          "nodes": 58215,
+          "edges": 80208,
+          "lengthKm": 15113.067
+        },
+        {
+          "id": 1,
+          "nodes": 2544,
+          "edges": 3383,
+          "lengthKm": 882.361
+        },
+        {
+          "id": 2,
+          "nodes": 99,
+          "edges": 107,
+          "lengthKm": 40.834
+        },
+        {
+          "id": 3,
+          "nodes": 112,
+          "edges": 135,
+          "lengthKm": 28.785
+        },
+        {
+          "id": 4,
+          "nodes": 202,
+          "edges": 275,
+          "lengthKm": 21.409
+        },
+        {
+          "id": 5,
+          "nodes": 113,
+          "edges": 172,
+          "lengthKm": 19.903
+        },
+        {
+          "id": 6,
+          "nodes": 86,
+          "edges": 108,
+          "lengthKm": 15.034
+        },
+        {
+          "id": 7,
+          "nodes": 46,
+          "edges": 59,
+          "lengthKm": 14.786
+        },
+        {
+          "id": 8,
+          "nodes": 107,
+          "edges": 144,
+          "lengthKm": 12.668
+        },
+        {
+          "id": 9,
+          "nodes": 36,
+          "edges": 43,
+          "lengthKm": 12.032
+        },
+        {
+          "id": 10,
+          "nodes": 40,
+          "edges": 44,
+          "lengthKm": 10.28
+        },
+        {
+          "id": 11,
+          "nodes": 39,
+          "edges": 43,
+          "lengthKm": 9.851
+        },
+        {
+          "id": 12,
+          "nodes": 22,
+          "edges": 27,
+          "lengthKm": 8.885
+        },
+        {
+          "id": 13,
+          "nodes": 24,
+          "edges": 29,
+          "lengthKm": 8.014
+        },
+        {
+          "id": 14,
+          "nodes": 25,
+          "edges": 29,
+          "lengthKm": 7.078
+        },
+        {
+          "id": 15,
+          "nodes": 73,
+          "edges": 98,
+          "lengthKm": 6.983
+        }
+      ]
+    },
+    {
+      "code": "TR-04",
+      "plate": 4,
+      "nameTr": "Ağrı",
+      "nameEn": "Agri",
+      "file": "tr-04-agri.ogpx",
+      "bytes": 1587725,
+      "sha256": "bec81565f6d3ee0154e0ddff9eb65f29af35def621480dbecba0240d38729e76",
+      "bbox": [
+        42.280041,
+        38.936249,
+        44.486936,
+        39.99508
+      ],
+      "dataVersion": "2026-12-06",
+      "nodeCount": 18832,
+      "edgeCount": 22766,
+      "componentCount": 24,
+      "largestComponentId": 0,
+      "components": [
+        {
+          "id": 0,
+          "nodes": 17532,
+          "edges": 21305,
+          "lengthKm": 5870.128
+        },
+        {
+          "id": 1,
+          "nodes": 143,
+          "edges": 155,
+          "lengthKm": 113.273
+        },
+        {
+          "id": 2,
+          "nodes": 93,
+          "edges": 116,
+          "lengthKm": 68.572
+        },
+        {
+          "id": 3,
+          "nodes": 113,
+          "edges": 127,
+          "lengthKm": 43.411
+        },
+        {
+          "id": 4,
+          "nodes": 79,
+          "edges": 93,
+          "lengthKm": 42.131
+        },
+        {
+          "id": 5,
+          "nodes": 116,
+          "edges": 124,
+          "lengthKm": 39.737
+        },
+        {
+          "id": 6,
+          "nodes": 66,
+          "edges": 68,
+          "lengthKm": 35.998
+        },
+        {
+          "id": 7,
+          "nodes": 43,
+          "edges": 44,
+          "lengthKm": 28.495
+        },
+        {
+          "id": 8,
+          "nodes": 115,
+          "edges": 157,
+          "lengthKm": 23.815
+        },
+        {
+          "id": 9,
+          "nodes": 47,
+          "edges": 56,
+          "lengthKm": 23.703
+        },
+        {
+          "id": 10,
+          "nodes": 26,
+          "edges": 31,
+          "lengthKm": 23.002
+        },
+        {
+          "id": 11,
+          "nodes": 76,
+          "edges": 77,
+          "lengthKm": 22.738
+        },
+        {
+          "id": 12,
+          "nodes": 37,
+          "edges": 41,
+          "lengthKm": 18.654
+        },
+        {
+          "id": 13,
+          "nodes": 56,
+          "edges": 58,
+          "lengthKm": 12.277
+        },
+        {
+          "id": 14,
+          "nodes": 25,
+          "edges": 26,
+          "lengthKm": 11.703
+        },
+        {
+          "id": 15,
+          "nodes": 20,
+          "edges": 23,
+          "lengthKm": 10.942
+        },
+        {
+          "id": 16,
+          "nodes": 20,
+          "edges": 20,
+          "lengthKm": 10.884
+        },
+        {
+          "id": 17,
+          "nodes": 58,
+          "edges": 65,
+          "lengthKm": 9.104
+        },
+        {
+          "id": 18,
+          "nodes": 27,
+          "edges": 27,
+          "lengthKm": 8.004
+        },
+        {
+          "id": 19,
+          "nodes": 34,
+          "edges": 42,
+          "lengthKm": 6.951
+        },
+        {
+          "id": 20,
+          "nodes": 29,
+          "edges": 28,
+          "lengthKm": 6.065
+        },
+        {
+          "id": 21,
+          "nodes": 30,
+          "edges": 30,
+          "lengthKm": 5.978
+        },
+        {
+          "id": 22,
+          "nodes": 29,
+          "edges": 33,
+          "lengthKm": 5.321
+        },
+        {
+          "id": 23,
+          "nodes": 18,
+          "edges": 20,
+          "lengthKm": 5.226
+        }
+      ]
+    },
+    {
+      "code": "TR-05",
+      "plate": 5,
+      "nameTr": "Amasya",
+      "nameEn": "Amasya",
+      "file": "tr-05-amasya.ogpx",
+      "bytes": 2090470,
+      "sha256": "046d6b83188818462ec5d26de8686411c4ea72662e7918f9fbcf5dfecb2e72e3",
+      "bbox": [
+        34.996913,
+        40.241913,
+        36.510627,
+        41.075773
+      ],
+      "dataVersion": "2026-12-06",
+      "nodeCount": 24800,
+      "edgeCount": 32010,
+      "componentCount": 10,
+      "largestComponentId": 0,
+      "components": [
+        {
+          "id": 0,
+          "nodes": 23365,
+          "edges": 30337,
+          "lengthKm": 6520.645
+        },
+        {
+          "id": 1,
+          "nodes": 902,
+          "edges": 1057,
+          "lengthKm": 416.07
+        },
+        {
+          "id": 2,
+          "nodes": 114,
+          "edges": 134,
+          "lengthKm": 54.912
+        },
+        {
+          "id": 3,
+          "nodes": 82,
+          "edges": 86,
+          "lengthKm": 37.056
+        },
+        {
+          "id": 4,
+          "nodes": 92,
+          "edges": 102,
+          "lengthKm": 24.133
+        },
+        {
+          "id": 5,
+          "nodes": 40,
+          "edges": 44,
+          "lengthKm": 15.998
+        },
+        {
+          "id": 6,
+          "nodes": 40,
+          "edges": 39,
+          "lengthKm": 11.044
+        },
+        {
+          "id": 7,
+          "nodes": 83,
+          "edges": 119,
+          "lengthKm": 8.565
+        },
+        {
+          "id": 8,
+          "nodes": 30,
+          "edges": 36,
+          "lengthKm": 6.829
+        },
+        {
+          "id": 9,
+          "nodes": 52,
+          "edges": 56,
+          "lengthKm": 6.448
+        }
+      ]
+    },
+    {
+      "code": "TR-06",
+      "plate": 6,
+      "nameTr": "Ankara",
+      "nameEn": "Ankara",
+      "file": "tr-06-ankara.ogpx",
+      "bytes": 15709010,
+      "sha256": "2975707dbbe8838793528f61cd1a9cf543a54c2e781d0e92ff4cb7797f75bd01",
+      "bbox": [
+        30.837698,
+        38.739782,
+        33.834538,
+        40.755988
+      ],
+      "dataVersion": "2026-12-06",
+      "nodeCount": 203578,
+      "edgeCount": 281309,
+      "componentCount": 36,
+      "largestComponentId": 0,
+      "components": [
+        {
+          "id": 0,
+          "nodes": 200899,
+          "edges": 277907,
+          "lengthKm": 36215.671
+        },
+        {
+          "id": 1,
+          "nodes": 309,
+          "edges": 358,
+          "lengthKm": 147.624
+        },
+        {
+          "id": 2,
+          "nodes": 377,
+          "edges": 547,
+          "lengthKm": 77.064
+        },
+        {
+          "id": 3,
+          "nodes": 364,
+          "edges": 513,
+          "lengthKm": 30.121
+        },
+        {
+          "id": 4,
+          "nodes": 105,
+          "edges": 117,
+          "lengthKm": 27.72
+        },
+        {
+          "id": 5,
+          "nodes": 52,
+          "edges": 69,
+          "lengthKm": 24.791
+        },
+        {
+          "id": 6,
+          "nodes": 34,
+          "edges": 37,
+          "lengthKm": 24.52
+        },
+        {
+          "id": 7,
+          "nodes": 22,
+          "edges": 24,
+          "lengthKm": 18.965
+        },
+        {
+          "id": 8,
+          "nodes": 89,
+          "edges": 111,
+          "lengthKm": 17.351
+        },
+        {
+          "id": 9,
+          "nodes": 34,
+          "edges": 37,
+          "lengthKm": 17.059
+        },
+        {
+          "id": 10,
+          "nodes": 36,
+          "edges": 40,
+          "lengthKm": 13.891
+        },
+        {
+          "id": 11,
+          "nodes": 45,
+          "edges": 53,
+          "lengthKm": 13.451
+        },
+        {
+          "id": 12,
+          "nodes": 93,
+          "edges": 108,
+          "lengthKm": 13.317
+        },
+        {
+          "id": 13,
+          "nodes": 34,
+          "edges": 36,
+          "lengthKm": 12.585
+        },
+        {
+          "id": 14,
+          "nodes": 50,
+          "edges": 77,
+          "lengthKm": 12.154
+        },
+        {
+          "id": 15,
+          "nodes": 57,
+          "edges": 76,
+          "lengthKm": 11.452
+        },
+        {
+          "id": 16,
+          "nodes": 40,
+          "edges": 55,
+          "lengthKm": 11.39
+        },
+        {
+          "id": 17,
+          "nodes": 28,
+          "edges": 38,
+          "lengthKm": 11.358
+        },
+        {
+          "id": 18,
+          "nodes": 68,
+          "edges": 80,
+          "lengthKm": 8.678
+        },
+        {
+          "id": 19,
+          "nodes": 102,
+          "edges": 135,
+          "lengthKm": 8.611
+        },
+        {
+          "id": 20,
+          "nodes": 20,
+          "edges": 24,
+          "lengthKm": 8.321
+        },
+        {
+          "id": 21,
+          "nodes": 34,
+          "edges": 42,
+          "lengthKm": 7.424
+        },
+        {
+          "id": 22,
+          "nodes": 34,
+          "edges": 42,
+          "lengthKm": 7.196
+        },
+        {
+          "id": 23,
+          "nodes": 62,
+          "edges": 79,
+          "lengthKm": 7.166
+        },
+        {
+          "id": 24,
+          "nodes": 45,
+          "edges": 54,
+          "lengthKm": 7.098
+        },
+        {
+          "id": 25,
+          "nodes": 48,
+          "edges": 55,
+          "lengthKm": 6.919
+        },
+        {
+          "id": 26,
+          "nodes": 66,
+          "edges": 79,
+          "lengthKm": 6.73
+        },
+        {
+          "id": 27,
+          "nodes": 38,
+          "edges": 45,
+          "lengthKm": 6.66
+        },
+        {
+          "id": 28,
+          "nodes": 21,
+          "edges": 20,
+          "lengthKm": 6.079
+        },
+        {
+          "id": 29,
+          "nodes": 52,
+          "edges": 57,
+          "lengthKm": 5.935
+        },
+        {
+          "id": 30,
+          "nodes": 23,
+          "edges": 24,
+          "lengthKm": 5.884
+        },
+        {
+          "id": 31,
+          "nodes": 20,
+          "edges": 22,
+          "lengthKm": 5.856
+        },
+        {
+          "id": 32,
+          "nodes": 52,
+          "edges": 69,
+          "lengthKm": 5.777
+        },
+        {
+          "id": 33,
+          "nodes": 120,
+          "edges": 150,
+          "lengthKm": 5.729
+        },
+        {
+          "id": 34,
+          "nodes": 82,
+          "edges": 105,
+          "lengthKm": 5.413
+        },
+        {
+          "id": 35,
+          "nodes": 23,
+          "edges": 24,
+          "lengthKm": 5.075
+        }
+      ]
+    },
+    {
+      "code": "TR-07",
+      "plate": 7,
+      "nameTr": "Antalya",
+      "nameEn": "Antalya",
+      "file": "tr-07-antalya.ogpx",
+      "bytes": 13169823,
+      "sha256": "d705ec850033eef619ef2463f5d5b8a1dc7d2b9ee7ad613e35e30190635d7d20",
+      "bbox": [
+        29.261792,
+        36.095703,
+        32.618426,
+        37.439176
+      ],
+      "dataVersion": "2026-12-06",
+      "nodeCount": 161465,
+      "edgeCount": 216232,
+      "componentCount": 21,
+      "largestComponentId": 0,
+      "components": [
+        {
+          "id": 0,
+          "nodes": 160604,
+          "edges": 215206,
+          "lengthKm": 37543.421
+        },
+        {
+          "id": 1,
+          "nodes": 184,
+          "edges": 256,
+          "lengthKm": 22.336
+        },
+        {
+          "id": 2,
+          "nodes": 115,
+          "edges": 127,
+          "lengthKm": 13.928
+        },
+        {
+          "id": 3,
+          "nodes": 19,
+          "edges": 22,
+          "lengthKm": 13.539
+        },
+        {
+          "id": 4,
+          "nodes": 53,
+          "edges": 58,
+          "lengthKm": 12.817
+        },
+        {
+          "id": 5,
+          "nodes": 31,
+          "edges": 32,
+          "lengthKm": 12.167
+        },
+        {
+          "id": 6,
+          "nodes": 26,
+          "edges": 29,
+          "lengthKm": 11.766
+        },
+        {
+          "id": 7,
+          "nodes": 57,
+          "edges": 60,
+          "lengthKm": 9.114
+        },
+        {
+          "id": 8,
+          "nodes": 23,
+          "edges": 24,
+          "lengthKm": 8.656
+        },
+        {
+          "id": 9,
+          "nodes": 31,
+          "edges": 31,
+          "lengthKm": 8.245
+        },
+        {
+          "id": 10,
+          "nodes": 27,
+          "edges": 27,
+          "lengthKm": 8.091
+        },
+        {
+          "id": 11,
+          "nodes": 22,
+          "edges": 28,
+          "lengthKm": 7.955
+        },
+        {
+          "id": 12,
+          "nodes": 32,
+          "edges": 39,
+          "lengthKm": 6.962
+        },
+        {
+          "id": 13,
+          "nodes": 20,
+          "edges": 21,
+          "lengthKm": 6.395
+        },
+        {
+          "id": 14,
+          "nodes": 22,
+          "edges": 26,
+          "lengthKm": 6.044
+        },
+        {
+          "id": 15,
+          "nodes": 57,
+          "edges": 74,
+          "lengthKm": 5.902
+        },
+        {
+          "id": 16,
+          "nodes": 22,
+          "edges": 21,
+          "lengthKm": 5.76
+        },
+        {
+          "id": 17,
+          "nodes": 27,
+          "edges": 35,
+          "lengthKm": 5.618
+        },
+        {
+          "id": 18,
+          "nodes": 17,
+          "edges": 20,
+          "lengthKm": 5.384
+        },
+        {
+          "id": 19,
+          "nodes": 49,
+          "edges": 61,
+          "lengthKm": 5.271
+        },
+        {
+          "id": 20,
+          "nodes": 27,
+          "edges": 35,
+          "lengthKm": 5.001
+        }
+      ]
+    },
+    {
+      "code": "TR-08",
+      "plate": 8,
+      "nameTr": "Artvin",
+      "nameEn": "Artvin",
+      "file": "tr-08-artvin.ogpx",
+      "bytes": 1216388,
+      "sha256": "1c94ae51f60221011e2d7690b604fc492014cbc62da0270b348b513101ce24b8",
+      "bbox": [
+        41.142243,
+        40.593212,
+        42.591931,
+        41.519486
+      ],
+      "dataVersion": "2026-12-06",
+      "nodeCount": 11293,
+      "edgeCount": 12729,
+      "componentCount": 1,
+      "largestComponentId": 0,
+      "components": [
+        {
+          "id": 0,
+          "nodes": 11293,
+          "edges": 12729,
+          "lengthKm": 5992.0
+        }
+      ]
+    },
+    {
+      "code": "TR-09",
+      "plate": 9,
+      "nameTr": "Aydın",
+      "nameEn": "Aydin",
+      "file": "tr-09-aydin.ogpx",
+      "bytes": 5178484,
+      "sha256": "f469acc1c6bcba10a77d2a22a6bd882d6a50bd0e919120016f2f512eb4f76db4",
+      "bbox": [
+        27.066354,
+        37.335846,
+        28.844716,
+        38.121977
+      ],
+      "dataVersion": "2026-12-06",
+      "nodeCount": 64263,
+      "edgeCount": 88028,
+      "componentCount": 17,
+      "largestComponentId": 0,
+      "components": [
+        {
+          "id": 0,
+          "nodes": 63052,
+          "edges": 86534,
+          "lengthKm": 13735.189
+        },
+        {
+          "id": 1,
+          "nodes": 189,
+          "edges": 225,
+          "lengthKm": 112.132
+        },
+        {
+          "id": 2,
+          "nodes": 193,
+          "edges": 239,
+          "lengthKm": 47.846
+        },
+        {
+          "id": 3,
+          "nodes": 86,
+          "edges": 100,
+          "lengthKm": 45.987
+        },
+        {
+          "id": 4,
+          "nodes": 240,
+          "edges": 312,
+          "lengthKm": 23.28
+        },
+        {
+          "id": 5,
+          "nodes": 106,
+          "edges": 142,
+          "lengthKm": 17.67
+        },
+        {
+          "id": 6,
+          "nodes": 32,
+          "edges": 44,
+          "lengthKm": 10.861
+        },
+        {
+          "id": 7,
+          "nodes": 36,
+          "edges": 36,
+          "lengthKm": 9.955
+        },
+        {
+          "id": 8,
+          "nodes": 25,
+          "edges": 30,
+          "lengthKm": 9.256
+        },
+        {
+          "id": 9,
+          "nodes": 30,
+          "edges": 36,
+          "lengthKm": 9.169
+        },
+        {
+          "id": 10,
+          "nodes": 32,
+          "edges": 39,
+          "lengthKm": 8.867
+        },
+        {
+          "id": 11,
+          "nodes": 44,
+          "edges": 56,
+          "lengthKm": 7.458
+        },
+        {
+          "id": 12,
+          "nodes": 46,
+          "edges": 60,
+          "lengthKm": 6.395
+        },
+        {
+          "id": 13,
+          "nodes": 29,
+          "edges": 36,
+          "lengthKm": 5.974
+        },
+        {
+          "id": 14,
+          "nodes": 38,
+          "edges": 43,
+          "lengthKm": 5.578
+        },
+        {
+          "id": 15,
+          "nodes": 55,
+          "edges": 63,
+          "lengthKm": 5.359
+        },
+        {
+          "id": 16,
+          "nodes": 30,
+          "edges": 33,
+          "lengthKm": 5.284
+        }
+      ]
+    },
+    {
+      "code": "TR-10",
+      "plate": 10,
+      "nameTr": "Balıkesir",
+      "nameEn": "Balikesir",
+      "file": "tr-10-balikesir.ogpx",
+      "bytes": 8810372,
+      "sha256": "988625f4e69aec0dbedf2d887179eae98f216e93885b17ede45963c8dfc53f00",
+      "bbox": [
+        26.59525,
+        39.072906,
+        28.978169,
+        40.660368
+      ],
+      "dataVersion": "2026-12-06",
+      "nodeCount": 107875,
+      "edgeCount": 147100,
+      "componentCount": 25,
+      "largestComponentId": 0,
+      "components": [
+        {
+          "id": 0,
+          "nodes": 100411,
+          "edges": 137160,
+          "lengthKm": 23661.487
+        },
+        {
+          "id": 1,
+          "nodes": 1741,
+          "edges": 2214,
+          "lengthKm": 369.668
+        },
+        {
+          "id": 2,
+          "nodes": 1966,
+          "edges": 2802,
+          "lengthKm": 266.338
+        },
+        {
+          "id": 3,
+          "nodes": 1636,
+          "edges": 2175,
+          "lengthKm": 171.987
+        },
+        {
+          "id": 4,
+          "nodes": 407,
+          "edges": 490,
+          "lengthKm": 88.029
+        },
+        {
+          "id": 5,
+          "nodes": 148,
+          "edges": 170,
+          "lengthKm": 52.191
+        },
+        {
+          "id": 6,
+          "nodes": 129,
+          "edges": 171,
+          "lengthKm": 29.634
+        },
+        {
+          "id": 7,
+          "nodes": 231,
+          "edges": 313,
+          "lengthKm": 29.484
+        },
+        {
+          "id": 8,
+          "nodes": 163,
+          "edges": 254,
+          "lengthKm": 27.157
+        },
+        {
+          "id": 9,
+          "nodes": 89,
+          "edges": 131,
+          "lengthKm": 20.12
+        },
+        {
+          "id": 10,
+          "nodes": 201,
+          "edges": 277,
+          "lengthKm": 19.126
+        },
+        {
+          "id": 11,
+          "nodes": 110,
+          "edges": 134,
+          "lengthKm": 17.985
+        },
+        {
+          "id": 12,
+          "nodes": 113,
+          "edges": 138,
+          "lengthKm": 16.518
+        },
+        {
+          "id": 13,
+          "nodes": 77,
+          "edges": 103,
+          "lengthKm": 16.315
+        },
+        {
+          "id": 14,
+          "nodes": 26,
+          "edges": 30,
+          "lengthKm": 14.873
+        },
+        {
+          "id": 15,
+          "nodes": 64,
+          "edges": 81,
+          "lengthKm": 13.027
+        },
+        {
+          "id": 16,
+          "nodes": 23,
+          "edges": 25,
+          "lengthKm": 12.741
+        },
+        {
+          "id": 17,
+          "nodes": 65,
+          "edges": 78,
+          "lengthKm": 11.713
+        },
+        {
+          "id": 18,
+          "nodes": 21,
+          "edges": 21,
+          "lengthKm": 10.617
+        },
+        {
+          "id": 19,
+          "nodes": 78,
+          "edges": 113,
+          "lengthKm": 8.64
+        },
+        {
+          "id": 20,
+          "nodes": 31,
+          "edges": 42,
+          "lengthKm": 7.396
+        },
+        {
+          "id": 21,
+          "nodes": 35,
+          "edges": 40,
+          "lengthKm": 7.376
+        },
+        {
+          "id": 22,
+          "nodes": 37,
+          "edges": 49,
+          "lengthKm": 6.365
+        },
+        {
+          "id": 23,
+          "nodes": 23,
+          "edges": 25,
+          "lengthKm": 6.184
+        },
+        {
+          "id": 24,
+          "nodes": 50,
+          "edges": 64,
+          "lengthKm": 5.262
+        }
+      ]
+    },
+    {
+      "code": "TR-11",
+      "plate": 11,
+      "nameTr": "Bilecik",
+      "nameEn": "Bilecik",
+      "file": "tr-11-bilecik.ogpx",
+      "bytes": 1546835,
+      "sha256": "2e7e289b42b83b97edc66e8796466b15bcb02cba79d74534bea9f17c0730d6e7",
+      "bbox": [
+        29.721664,
+        39.659946,
+        30.6481,
+        40.52637
+      ],
+      "dataVersion": "2026-12-06",
+      "nodeCount": 17996,
+      "edgeCount": 23235,
+      "componentCount": 9,
+      "largestComponentId": 0,
+      "components": [
+        {
+          "id": 0,
+          "nodes": 17517,
+          "edges": 22700,
+          "lengthKm": 5337.393
+        },
+        {
+          "id": 1,
+          "nodes": 239,
+          "edges": 261,
+          "lengthKm": 98.64
+        },
+        {
+          "id": 2,
+          "nodes": 46,
+          "edges": 55,
+          "lengthKm": 16.302
+        },
+        {
+          "id": 3,
+          "nodes": 28,
+          "edges": 28,
+          "lengthKm": 15.525
+        },
+        {
+          "id": 4,
+          "nodes": 35,
+          "edges": 40,
+          "lengthKm": 14.499
+        },
+        {
+          "id": 5,
+          "nodes": 60,
+          "edges": 74,
+          "lengthKm": 12.826
+        },
+        {
+          "id": 6,
+          "nodes": 19,
+          "edges": 20,
+          "lengthKm": 9.876
+        },
+        {
+          "id": 7,
+          "nodes": 29,
+          "edges": 33,
+          "lengthKm": 6.218
+        },
+        {
+          "id": 8,
+          "nodes": 23,
+          "edges": 24,
+          "lengthKm": 5.756
+        }
+      ]
+    },
+    {
+      "code": "TR-12",
+      "plate": 12,
+      "nameTr": "Bingöl",
+      "nameEn": "Bingol",
+      "file": "tr-12-bingol.ogpx",
+      "bytes": 1008669,
+      "sha256": "ffefda3d571da614b392a5175f1d02f4dbebed68fb7d814b155d81771f7ca055",
+      "bbox": [
+        39.946843,
+        38.500067,
+        41.265145,
+        39.504492
+      ],
+      "dataVersion": "2026-12-06",
+      "nodeCount": 9713,
+      "edgeCount": 11975,
+      "componentCount": 28,
+      "largestComponentId": 0,
+      "components": [
+        {
+          "id": 0,
+          "nodes": 4891,
+          "edges": 6218,
+          "lengthKm": 2034.308
+        },
+        {
+          "id": 1,
+          "nodes": 1857,
+          "edges": 2239,
+          "lengthKm": 1061.408
+        },
+        {
+          "id": 2,
+          "nodes": 500,
+          "edges": 557,
+          "lengthKm": 327.113
+        },
+        {
+          "id": 3,
+          "nodes": 322,
+          "edges": 353,
+          "lengthKm": 270.026
+        },
+        {
+          "id": 4,
+          "nodes": 642,
+          "edges": 847,
+          "lengthKm": 165.466
+        },
+        {
+          "id": 5,
+          "nodes": 213,
+          "edges": 234,
+          "lengthKm": 146.279
+        },
+        {
+          "id": 6,
+          "nodes": 156,
+          "edges": 173,
+          "lengthKm": 90.748
+        },
+        {
+          "id": 7,
+          "nodes": 82,
+          "edges": 93,
+          "lengthKm": 59.178
+        },
+        {
+          "id": 8,
+          "nodes": 196,
+          "edges": 266,
+          "lengthKm": 29.479
+        },
+        {
+          "id": 9,
+          "nodes": 31,
+          "edges": 35,
+          "lengthKm": 26.864
+        },
+        {
+          "id": 10,
+          "nodes": 51,
+          "edges": 57,
+          "lengthKm": 26.477
+        },
+        {
+          "id": 11,
+          "nodes": 43,
+          "edges": 45,
+          "lengthKm": 26.31
+        },
+        {
+          "id": 12,
+          "nodes": 37,
+          "edges": 37,
+          "lengthKm": 24.084
+        },
+        {
+          "id": 13,
+          "nodes": 32,
+          "edges": 32,
+          "lengthKm": 22.129
+        },
+        {
+          "id": 14,
+          "nodes": 45,
+          "edges": 49,
+          "lengthKm": 21.952
+        },
+        {
+          "id": 15,
+          "nodes": 76,
+          "edges": 90,
+          "lengthKm": 21.488
+        },
+        {
+          "id": 16,
+          "nodes": 90,
+          "edges": 116,
+          "lengthKm": 15.928
+        },
+        {
+          "id": 17,
+          "nodes": 21,
+          "edges": 21,
+          "lengthKm": 15.922
+        },
+        {
+          "id": 18,
+          "nodes": 39,
+          "edges": 46,
+          "lengthKm": 14.788
+        },
+        {
+          "id": 19,
+          "nodes": 34,
+          "edges": 36,
+          "lengthKm": 13.963
+        },
+        {
+          "id": 20,
+          "nodes": 41,
+          "edges": 59,
+          "lengthKm": 13.67
+        },
+        {
+          "id": 21,
+          "nodes": 22,
+          "edges": 23,
+          "lengthKm": 12.542
+        },
+        {
+          "id": 22,
+          "nodes": 105,
+          "edges": 122,
+          "lengthKm": 10.926
+        },
+        {
+          "id": 23,
+          "nodes": 66,
+          "edges": 78,
+          "lengthKm": 10.135
+        },
+        {
+          "id": 24,
+          "nodes": 23,
+          "edges": 26,
+          "lengthKm": 8.987
+        },
+        {
+          "id": 25,
+          "nodes": 47,
+          "edges": 63,
+          "lengthKm": 8.077
+        },
+        {
+          "id": 26,
+          "nodes": 27,
+          "edges": 32,
+          "lengthKm": 6.599
+        },
+        {
+          "id": 27,
+          "nodes": 24,
+          "edges": 28,
+          "lengthKm": 5.238
+        }
+      ]
+    },
+    {
+      "code": "TR-13",
+      "plate": 13,
+      "nameTr": "Bitlis",
+      "nameEn": "Bitlis",
+      "file": "tr-13-bitlis.ogpx",
+      "bytes": 986626,
+      "sha256": "d074302a780231f58f607c128e702acd720d1d160ad224220aff6306263aca2f",
+      "bbox": [
+        41.537061,
+        37.981107,
+        43.153031,
+        38.994289
+      ],
+      "dataVersion": "2026-12-06",
+      "nodeCount": 10115,
+      "edgeCount": 12329,
+      "componentCount": 20,
+      "largestComponentId": 0,
+      "components": [
+        {
+          "id": 0,
+          "nodes": 8238,
+          "edges": 10129,
+          "lengthKm": 3108.973
+        },
+        {
+          "id": 1,
+          "nodes": 924,
+          "edges": 1104,
+          "lengthKm": 426.135
+        },
+        {
+          "id": 2,
+          "nodes": 200,
+          "edges": 245,
+          "lengthKm": 94.428
+        },
+        {
+          "id": 3,
+          "nodes": 121,
+          "edges": 138,
+          "lengthKm": 57.09
+        },
+        {
+          "id": 4,
+          "nodes": 67,
+          "edges": 71,
+          "lengthKm": 41.715
+        },
+        {
+          "id": 5,
+          "nodes": 26,
+          "edges": 26,
+          "lengthKm": 40.847
+        },
+        {
+          "id": 6,
+          "nodes": 31,
+          "edges": 34,
+          "lengthKm": 35.482
+        },
+        {
+          "id": 7,
+          "nodes": 67,
+          "edges": 77,
+          "lengthKm": 32.006
+        },
+        {
+          "id": 8,
+          "nodes": 74,
+          "edges": 83,
+          "lengthKm": 28.343
+        },
+        {
+          "id": 9,
+          "nodes": 27,
+          "edges": 26,
+          "lengthKm": 27.103
+        },
+        {
+          "id": 10,
+          "nodes": 28,
+          "edges": 30,
+          "lengthKm": 21.95
+        },
+        {
+          "id": 11,
+          "nodes": 23,
+          "edges": 22,
+          "lengthKm": 21.015
+        },
+        {
+          "id": 12,
+          "nodes": 43,
+          "edges": 50,
+          "lengthKm": 18.258
+        },
+        {
+          "id": 13,
+          "nodes": 29,
+          "edges": 33,
+          "lengthKm": 9.524
+        },
+        {
+          "id": 14,
+          "nodes": 23,
+          "edges": 28,
+          "lengthKm": 9.156
+        },
+        {
+          "id": 15,
+          "nodes": 66,
+          "edges": 84,
+          "lengthKm": 9.147
+        },
+        {
+          "id": 16,
+          "nodes": 36,
+          "edges": 46,
+          "lengthKm": 7.034
+        },
+        {
+          "id": 17,
+          "nodes": 25,
+          "edges": 25,
+          "lengthKm": 6.994
+        },
+        {
+          "id": 18,
+          "nodes": 25,
+          "edges": 26,
+          "lengthKm": 6.54
+        },
+        {
+          "id": 19,
+          "nodes": 42,
+          "edges": 52,
+          "lengthKm": 5.571
+        }
+      ]
+    },
+    {
+      "code": "TR-14",
+      "plate": 14,
+      "nameTr": "Bolu",
+      "nameEn": "Bolu",
+      "file": "tr-14-bolu.ogpx",
+      "bytes": 2676793,
+      "sha256": "60fb6c740a9e015d1489f2debd9e609c632f86b082f1262c797f6ac0b3d5a348",
+      "bbox": [
+        30.573894,
+        40.148669,
+        32.548396,
+        41.094018
+      ],
+      "dataVersion": "2026-12-06",
+      "nodeCount": 30398,
+      "edgeCount": 39722,
+      "componentCount": 7,
+      "largestComponentId": 0,
+      "components": [
+        {
+          "id": 0,
+          "nodes": 30153,
+          "edges": 39450,
+          "lengthKm": 9383.955
+        },
+        {
+          "id": 1,
+          "nodes": 48,
+          "edges": 52,
+          "lengthKm": 37.106
+        },
+        {
+          "id": 2,
+          "nodes": 25,
+          "edges": 24,
+          "lengthKm": 31.168
+        },
+        {
+          "id": 3,
+          "nodes": 65,
+          "edges": 76,
+          "lengthKm": 18.288
+        },
+        {
+          "id": 4,
+          "nodes": 26,
+          "edges": 28,
+          "lengthKm": 12.18
+        },
+        {
+          "id": 5,
+          "nodes": 49,
+          "edges": 53,
+          "lengthKm": 10.388
+        },
+        {
+          "id": 6,
+          "nodes": 32,
+          "edges": 39,
+          "lengthKm": 9.3
+        }
+      ]
+    },
+    {
+      "code": "TR-15",
+      "plate": 15,
+      "nameTr": "Burdur",
+      "nameEn": "Burdur",
+      "file": "tr-15-burdur.ogpx",
+      "bytes": 1626783,
+      "sha256": "ab335d41fae74f52f7dbc4f3a2ae9b46f73e26bf315905f51779f612e40ff9cd",
+      "bbox": [
+        29.339476,
+        36.800722,
+        30.95009,
+        37.806919
+      ],
+      "dataVersion": "2026-12-06",
+      "nodeCount": 18931,
+      "edgeCount": 26060,
+      "componentCount": 13,
+      "largestComponentId": 0,
+      "components": [
+        {
+          "id": 0,
+          "nodes": 11905,
+          "edges": 16116,
+          "lengthKm": 3934.36
+        },
+        {
+          "id": 1,
+          "nodes": 2627,
+          "edges": 3547,
+          "lengthKm": 835.261
+        },
+        {
+          "id": 2,
+          "nodes": 3313,
+          "edges": 4922,
+          "lengthKm": 430.67
+        },
+        {
+          "id": 3,
+          "nodes": 458,
+          "edges": 661,
+          "lengthKm": 76.111
+        },
+        {
+          "id": 4,
+          "nodes": 173,
+          "edges": 220,
+          "lengthKm": 42.572
+        },
+        {
+          "id": 5,
+          "nodes": 94,
+          "edges": 124,
+          "lengthKm": 24.245
+        },
+        {
+          "id": 6,
+          "nodes": 44,
+          "edges": 55,
+          "lengthKm": 20.729
+        },
+        {
+          "id": 7,
+          "nodes": 55,
+          "edges": 73,
+          "lengthKm": 18.689
+        },
+        {
+          "id": 8,
+          "nodes": 86,
+          "edges": 112,
+          "lengthKm": 13.603
+        },
+        {
+          "id": 9,
+          "nodes": 60,
+          "edges": 90,
+          "lengthKm": 8.19
+        },
+        {
+          "id": 10,
+          "nodes": 54,
+          "edges": 65,
+          "lengthKm": 6.55
+        },
+        {
+          "id": 11,
+          "nodes": 35,
+          "edges": 48,
+          "lengthKm": 6.36
+        },
+        {
+          "id": 12,
+          "nodes": 27,
+          "edges": 27,
+          "lengthKm": 5.42
+        }
+      ]
+    },
+    {
+      "code": "TR-16",
+      "plate": 16,
+      "nameTr": "Bursa",
+      "nameEn": "Bursa",
+      "file": "tr-16-bursa.ogpx",
+      "bytes": 9794523,
+      "sha256": "7877a9fc1d85c44241cd1e5827058ce7fa03c10eb4619e240e57dc9fd0952c6c",
+      "bbox": [
+        28.088464,
+        39.593615,
+        29.90485,
+        40.611197
+      ],
+      "dataVersion": "2026-12-06",
+      "nodeCount": 123999,
+      "edgeCount": 172696,
+      "componentCount": 8,
+      "largestComponentId": 0,
+      "components": [
+        {
+          "id": 0,
+          "nodes": 123338,
+          "edges": 171874,
+          "lengthKm": 24391.521
+        },
+        {
+          "id": 1,
+          "nodes": 251,
+          "edges": 302,
+          "lengthKm": 80.404
+        },
+        {
+          "id": 2,
+          "nodes": 159,
+          "edges": 188,
+          "lengthKm": 48.694
+        },
+        {
+          "id": 3,
+          "nodes": 18,
+          "edges": 21,
+          "lengthKm": 14.295
+        },
+        {
+          "id": 4,
+          "nodes": 119,
+          "edges": 172,
+          "lengthKm": 13.083
+        },
+        {
+          "id": 5,
+          "nodes": 55,
+          "edges": 75,
+          "lengthKm": 12.476
+        },
+        {
+          "id": 6,
+          "nodes": 32,
+          "edges": 35,
+          "lengthKm": 6.377
+        },
+        {
+          "id": 7,
+          "nodes": 27,
+          "edges": 29,
+          "lengthKm": 5.94
+        }
+      ]
+    },
+    {
+      "code": "TR-17",
+      "plate": 17,
+      "nameTr": "Çanakkale",
+      "nameEn": "Canakkale",
+      "file": "tr-17-canakkale.ogpx",
+      "bytes": 4660794,
+      "sha256": "d1348b20374df90995dd8be11d6ba6fda6228c04acd9a4468e3bb01ab43aa213",
+      "bbox": [
+        25.669457,
+        39.454294,
+        27.514942,
+        40.754425
+      ],
+      "dataVersion": "2026-12-06",
+      "nodeCount": 54763,
+      "edgeCount": 72566,
+      "componentCount": 19,
+      "largestComponentId": 0,
+      "components": [
+        {
+          "id": 0,
+          "nodes": 41917,
+          "edges": 55893,
+          "lengthKm": 12944.089
+        },
+        {
+          "id": 1,
+          "nodes": 7650,
+          "edges": 10079,
+          "lengthKm": 2459.855
+        },
+        {
+          "id": 2,
+          "nodes": 2221,
+          "edges": 2851,
+          "lengthKm": 598.154
+        },
+        {
+          "id": 3,
+          "nodes": 1791,
+          "edges": 2185,
+          "lengthKm": 245.914
+        },
+        {
+          "id": 4,
+          "nodes": 180,
+          "edges": 215,
+          "lengthKm": 48.71
+        },
+        {
+          "id": 5,
+          "nodes": 91,
+          "edges": 122,
+          "lengthKm": 16.471
+        },
+        {
+          "id": 6,
+          "nodes": 50,
+          "edges": 59,
+          "lengthKm": 13.56
+        },
+        {
+          "id": 7,
+          "nodes": 25,
+          "edges": 24,
+          "lengthKm": 13.401
+        },
+        {
+          "id": 8,
+          "nodes": 52,
+          "edges": 67,
+          "lengthKm": 13.268
+        },
+        {
+          "id": 9,
+          "nodes": 63,
+          "edges": 91,
+          "lengthKm": 9.597
+        },
+        {
+          "id": 10,
+          "nodes": 153,
+          "edges": 219,
+          "lengthKm": 9.053
+        },
+        {
+          "id": 11,
+          "nodes": 48,
+          "edges": 64,
+          "lengthKm": 8.985
+        },
+        {
+          "id": 12,
+          "nodes": 21,
+          "edges": 20,
+          "lengthKm": 8.107
+        },
+        {
+          "id": 13,
+          "nodes": 155,
+          "edges": 211,
+          "lengthKm": 8.027
+        },
+        {
+          "id": 14,
+          "nodes": 138,
+          "edges": 191,
+          "lengthKm": 8.011
+        },
+        {
+          "id": 15,
+          "nodes": 91,
+          "edges": 118,
+          "lengthKm": 7.622
+        },
+        {
+          "id": 16,
+          "nodes": 41,
+          "edges": 51,
+          "lengthKm": 6.496
+        },
+        {
+          "id": 17,
+          "nodes": 44,
+          "edges": 64,
+          "lengthKm": 5.487
+        },
+        {
+          "id": 18,
+          "nodes": 32,
+          "edges": 42,
+          "lengthKm": 5.422
+        }
+      ]
+    },
+    {
+      "code": "TR-18",
+      "plate": 18,
+      "nameTr": "Çankırı",
+      "nameEn": "Cankiri",
+      "file": "tr-18-cankiri.ogpx",
+      "bytes": 1367445,
+      "sha256": "03c646fa7f5d93e3a8fa633e956f7755f8275831ad7fbc28e1ad2cc95c2052d3",
+      "bbox": [
+        32.609998,
+        40.261559,
+        34.161392,
+        41.080679
+      ],
+      "dataVersion": "2026-12-06",
+      "nodeCount": 15127,
+      "edgeCount": 19243,
+      "componentCount": 11,
+      "largestComponentId": 0,
+      "components": [
+        {
+          "id": 0,
+          "nodes": 14501,
+          "edges": 18509,
+          "lengthKm": 5409.893
+        },
+        {
+          "id": 1,
+          "nodes": 140,
+          "edges": 150,
+          "lengthKm": 81.436
+        },
+        {
+          "id": 2,
+          "nodes": 73,
+          "edges": 77,
+          "lengthKm": 54.685
+        },
+        {
+          "id": 3,
+          "nodes": 59,
+          "edges": 64,
+          "lengthKm": 43.844
+        },
+        {
+          "id": 4,
+          "nodes": 59,
+          "edges": 64,
+          "lengthKm": 33.821
+        },
+        {
+          "id": 5,
+          "nodes": 143,
+          "edges": 203,
+          "lengthKm": 25.387
+        },
+        {
+          "id": 6,
+          "nodes": 34,
+          "edges": 44,
+          "lengthKm": 17.349
+        },
+        {
+          "id": 7,
+          "nodes": 43,
+          "edges": 50,
+          "lengthKm": 10.98
+        },
+        {
+          "id": 8,
+          "nodes": 34,
+          "edges": 39,
+          "lengthKm": 9.838
+        },
+        {
+          "id": 9,
+          "nodes": 19,
+          "edges": 20,
+          "lengthKm": 7.372
+        },
+        {
+          "id": 10,
+          "nodes": 22,
+          "edges": 23,
+          "lengthKm": 6.279
+        }
+      ]
+    },
+    {
+      "code": "TR-19",
+      "plate": 19,
+      "nameTr": "Çorum",
+      "nameEn": "Corum",
+      "file": "tr-19-corum.ogpx",
+      "bytes": 3127673,
+      "sha256": "79f8ff07f32f2297550e5233b8b80b5e76401225f416fc4eed14153154a93252",
+      "bbox": [
+        33.989087,
+        39.940603,
+        35.530559,
+        41.339986
+      ],
+      "dataVersion": "2026-12-06",
+      "nodeCount": 36218,
+      "edgeCount": 47741,
+      "componentCount": 15,
+      "largestComponentId": 0,
+      "components": [
+        {
+          "id": 0,
+          "nodes": 35500,
+          "edges": 46898,
+          "lengthKm": 11016.626
+        },
+        {
+          "id": 1,
+          "nodes": 82,
+          "edges": 92,
+          "lengthKm": 53.977
+        },
+        {
+          "id": 2,
+          "nodes": 110,
+          "edges": 115,
+          "lengthKm": 41.326
+        },
+        {
+          "id": 3,
+          "nodes": 94,
+          "edges": 113,
+          "lengthKm": 33.193
+        },
+        {
+          "id": 4,
+          "nodes": 99,
+          "edges": 120,
+          "lengthKm": 22.893
+        },
+        {
+          "id": 5,
+          "nodes": 20,
+          "edges": 24,
+          "lengthKm": 18.562
+        },
+        {
+          "id": 6,
+          "nodes": 33,
+          "edges": 41,
+          "lengthKm": 11.139
+        },
+        {
+          "id": 7,
+          "nodes": 51,
+          "edges": 70,
+          "lengthKm": 9.915
+        },
+        {
+          "id": 8,
+          "nodes": 29,
+          "edges": 32,
+          "lengthKm": 9.333
+        },
+        {
+          "id": 9,
+          "nodes": 32,
+          "edges": 41,
+          "lengthKm": 9.145
+        },
+        {
+          "id": 10,
+          "nodes": 31,
+          "edges": 34,
+          "lengthKm": 9.046
+        },
+        {
+          "id": 11,
+          "nodes": 33,
+          "edges": 40,
+          "lengthKm": 8.382
+        },
+        {
+          "id": 12,
+          "nodes": 27,
+          "edges": 34,
+          "lengthKm": 7.275
+        },
+        {
+          "id": 13,
+          "nodes": 37,
+          "edges": 44,
+          "lengthKm": 6.362
+        },
+        {
+          "id": 14,
+          "nodes": 40,
+          "edges": 43,
+          "lengthKm": 5.047
+        }
+      ]
+    },
+    {
+      "code": "TR-20",
+      "plate": 20,
+      "nameTr": "Denizli",
+      "nameEn": "Denizli",
+      "file": "tr-20-denizli.ogpx",
+      "bytes": 5510794,
+      "sha256": "e3ee18150a046890a987b61a8f9ce606ae89963a6bbd2681754eab711b746dd3",
+      "bbox": [
+        28.583676,
+        36.876526,
+        30.079235,
+        38.466146
+      ],
+      "dataVersion": "2026-12-06",
+      "nodeCount": 67107,
+      "edgeCount": 95533,
+      "componentCount": 12,
+      "largestComponentId": 0,
+      "components": [
+        {
+          "id": 0,
+          "nodes": 65657,
+          "edges": 93688,
+          "lengthKm": 16114.373
+        },
+        {
+          "id": 1,
+          "nodes": 1138,
+          "edges": 1474,
+          "lengthKm": 329.497
+        },
+        {
+          "id": 2,
+          "nodes": 43,
+          "edges": 55,
+          "lengthKm": 18.163
+        },
+        {
+          "id": 3,
+          "nodes": 25,
+          "edges": 30,
+          "lengthKm": 13.715
+        },
+        {
+          "id": 4,
+          "nodes": 28,
+          "edges": 34,
+          "lengthKm": 12.14
+        },
+        {
+          "id": 5,
+          "nodes": 21,
+          "edges": 23,
+          "lengthKm": 9.295
+        },
+        {
+          "id": 6,
+          "nodes": 24,
+          "edges": 24,
+          "lengthKm": 7.461
+        },
+        {
+          "id": 7,
+          "nodes": 24,
+          "edges": 27,
+          "lengthKm": 6.496
+        },
+        {
+          "id": 8,
+          "nodes": 40,
+          "edges": 46,
+          "lengthKm": 6.242
+        },
+        {
+          "id": 9,
+          "nodes": 45,
+          "edges": 56,
+          "lengthKm": 5.961
+        },
+        {
+          "id": 10,
+          "nodes": 26,
+          "edges": 31,
+          "lengthKm": 5.113
+        },
+        {
+          "id": 11,
+          "nodes": 36,
+          "edges": 45,
+          "lengthKm": 5.047
+        }
+      ]
+    },
+    {
+      "code": "TR-21",
+      "plate": 21,
+      "nameTr": "Diyarbakır",
+      "nameEn": "Diyarbakir",
+      "file": "tr-21-diyarbakir.ogpx",
+      "bytes": 5207601,
+      "sha256": "b131e164b1490910e88aed54b988f828c256d45f359063c2fdf8c8d2b19f381d",
+      "bbox": [
+        39.11801,
+        37.520287,
+        41.337563,
+        38.65327
+      ],
+      "dataVersion": "2026-12-06",
+      "nodeCount": 67916,
+      "edgeCount": 85874,
+      "componentCount": 31,
+      "largestComponentId": 0,
+      "components": [
+        {
+          "id": 0,
+          "nodes": 66040,
+          "edges": 83744,
+          "lengthKm": 16686.451
+        },
+        {
+          "id": 1,
+          "nodes": 116,
+          "edges": 122,
+          "lengthKm": 61.582
+        },
+        {
+          "id": 2,
+          "nodes": 74,
+          "edges": 78,
+          "lengthKm": 35.907
+        },
+        {
+          "id": 3,
+          "nodes": 46,
+          "edges": 45,
+          "lengthKm": 35.104
+        },
+        {
+          "id": 4,
+          "nodes": 145,
+          "edges": 176,
+          "lengthKm": 31.193
+        },
+        {
+          "id": 5,
+          "nodes": 98,
+          "edges": 108,
+          "lengthKm": 23.83
+        },
+        {
+          "id": 6,
+          "nodes": 59,
+          "edges": 65,
+          "lengthKm": 20.761
+        },
+        {
+          "id": 7,
+          "nodes": 22,
+          "edges": 24,
+          "lengthKm": 19.666
+        },
+        {
+          "id": 8,
+          "nodes": 147,
+          "edges": 167,
+          "lengthKm": 18.463
+        },
+        {
+          "id": 9,
+          "nodes": 66,
+          "edges": 102,
+          "lengthKm": 18.339
+        },
+        {
+          "id": 10,
+          "nodes": 77,
+          "edges": 92,
+          "lengthKm": 17.543
+        },
+        {
+          "id": 11,
+          "nodes": 32,
+          "edges": 33,
+          "lengthKm": 16.651
+        },
+        {
+          "id": 12,
+          "nodes": 93,
+          "edges": 118,
+          "lengthKm": 16.034
+        },
+        {
+          "id": 13,
+          "nodes": 35,
+          "edges": 37,
+          "lengthKm": 15.564
+        },
+        {
+          "id": 14,
+          "nodes": 20,
+          "edges": 20,
+          "lengthKm": 14.376
+        },
+        {
+          "id": 15,
+          "nodes": 43,
+          "edges": 48,
+          "lengthKm": 13.398
+        },
+        {
+          "id": 16,
+          "nodes": 47,
+          "edges": 51,
+          "lengthKm": 12.894
+        },
+        {
+          "id": 17,
+          "nodes": 38,
+          "edges": 44,
+          "lengthKm": 12.851
+        },
+        {
+          "id": 18,
+          "nodes": 95,
+          "edges": 110,
+          "lengthKm": 11.149
+        },
+        {
+          "id": 19,
+          "nodes": 31,
+          "edges": 46,
+          "lengthKm": 9.313
+        },
+        {
+          "id": 20,
+          "nodes": 97,
+          "edges": 103,
+          "lengthKm": 9.028
+        },
+        {
+          "id": 21,
+          "nodes": 64,
+          "edges": 68,
+          "lengthKm": 8.512
+        },
+        {
+          "id": 22,
+          "nodes": 42,
+          "edges": 46,
+          "lengthKm": 8.498
+        },
+        {
+          "id": 23,
+          "nodes": 67,
+          "edges": 80,
+          "lengthKm": 7.403
+        },
+        {
+          "id": 24,
+          "nodes": 61,
+          "edges": 65,
+          "lengthKm": 7.282
+        },
+        {
+          "id": 25,
+          "nodes": 25,
+          "edges": 25,
+          "lengthKm": 7.107
+        },
+        {
+          "id": 26,
+          "nodes": 64,
+          "edges": 65,
+          "lengthKm": 6.981
+        },
+        {
+          "id": 27,
+          "nodes": 40,
+          "edges": 44,
+          "lengthKm": 6.357
+        },
+        {
+          "id": 28,
+          "nodes": 26,
+          "edges": 28,
+          "lengthKm": 5.958
+        },
+        {
+          "id": 29,
+          "nodes": 54,
+          "edges": 56,
+          "lengthKm": 5.685
+        },
+        {
+          "id": 30,
+          "nodes": 52,
+          "edges": 64,
+          "lengthKm": 5.657
+        }
+      ]
+    },
+    {
+      "code": "TR-22",
+      "plate": 22,
+      "nameTr": "Edirne",
+      "nameEn": "Edirne",
+      "file": "tr-22-edirne.ogpx",
+      "bytes": 3597907,
+      "sha256": "15535ed4fc406f18311a9296f7d853bfe3403967fd8e662039ab60b275459b82",
+      "bbox": [
+        26.03697,
+        40.59035,
+        27.013132,
+        42.002233
+      ],
+      "dataVersion": "2026-12-06",
+      "nodeCount": 44658,
+      "edgeCount": 58996,
+      "componentCount": 3,
+      "largestComponentId": 0,
+      "components": [
+        {
+          "id": 0,
+          "nodes": 44572,
+          "edges": 58900,
+          "lengthKm": 14338.074
+        },
+        {
+          "id": 1,
+          "nodes": 64,
+          "edges": 73,
+          "lengthKm": 24.302
+        },
+        {
+          "id": 2,
+          "nodes": 22,
+          "edges": 23,
+          "lengthKm": 7.993
+        }
+      ]
+    },
+    {
+      "code": "TR-23",
+      "plate": 23,
+      "nameTr": "Elazığ",
+      "nameEn": "Elazig",
+      "file": "tr-23-elazig.ogpx",
+      "bytes": 2758349,
+      "sha256": "7f48b96b96d28077c3925da15386a31cefc90d65714d45f9910965556d5a58a2",
+      "bbox": [
+        38.378512,
+        38.256887,
+        40.333514,
+        39.183019
+      ],
+      "dataVersion": "2026-12-06",
+      "nodeCount": 31489,
+      "edgeCount": 40246,
+      "componentCount": 12,
+      "largestComponentId": 0,
+      "components": [
+        {
+          "id": 0,
+          "nodes": 25293,
+          "edges": 32798,
+          "lengthKm": 7610.653
+        },
+        {
+          "id": 1,
+          "nodes": 3710,
+          "edges": 4499,
+          "lengthKm": 1906.535
+        },
+        {
+          "id": 2,
+          "nodes": 1755,
+          "edges": 2121,
+          "lengthKm": 655.441
+        },
+        {
+          "id": 3,
+          "nodes": 147,
+          "edges": 171,
+          "lengthKm": 67.894
+        },
+        {
+          "id": 4,
+          "nodes": 265,
+          "edges": 308,
+          "lengthKm": 58.523
+        },
+        {
+          "id": 5,
+          "nodes": 109,
+          "edges": 121,
+          "lengthKm": 31.677
+        },
+        {
+          "id": 6,
+          "nodes": 58,
+          "edges": 67,
+          "lengthKm": 24.59
+        },
+        {
+          "id": 7,
+          "nodes": 25,
+          "edges": 27,
+          "lengthKm": 12.895
+        },
+        {
+          "id": 8,
+          "nodes": 48,
+          "edges": 50,
+          "lengthKm": 11.978
+        },
+        {
+          "id": 9,
+          "nodes": 30,
+          "edges": 33,
+          "lengthKm": 11.654
+        },
+        {
+          "id": 10,
+          "nodes": 25,
+          "edges": 24,
+          "lengthKm": 5.894
+        },
+        {
+          "id": 11,
+          "nodes": 24,
+          "edges": 27,
+          "lengthKm": 5.467
+        }
+      ]
+    },
+    {
+      "code": "TR-24",
+      "plate": 24,
+      "nameTr": "Erzincan",
+      "nameEn": "Erzincan",
+      "file": "tr-24-erzincan.ogpx",
+      "bytes": 1782635,
+      "sha256": "2ad65bac2870f5ca2adfaf91bc6e56513992de38438ae6a495d58770afbc6d4b",
+      "bbox": [
+        38.312478,
+        39.020483,
+        40.68741,
+        40.059671
+      ],
+      "dataVersion": "2026-12-06",
+      "nodeCount": 18552,
+      "edgeCount": 24138,
+      "componentCount": 17,
+      "largestComponentId": 0,
+      "components": [
+        {
+          "id": 0,
+          "nodes": 13748,
+          "edges": 18430,
+          "lengthKm": 4270.884
+        },
+        {
+          "id": 1,
+          "nodes": 1455,
+          "edges": 1687,
+          "lengthKm": 1082.369
+        },
+        {
+          "id": 2,
+          "nodes": 1775,
+          "edges": 2153,
+          "lengthKm": 993.424
+        },
+        {
+          "id": 3,
+          "nodes": 760,
+          "edges": 897,
+          "lengthKm": 441.964
+        },
+        {
+          "id": 4,
+          "nodes": 245,
+          "edges": 295,
+          "lengthKm": 102.823
+        },
+        {
+          "id": 5,
+          "nodes": 67,
+          "edges": 70,
+          "lengthKm": 65.44
+        },
+        {
+          "id": 6,
+          "nodes": 84,
+          "edges": 87,
+          "lengthKm": 35.342
+        },
+        {
+          "id": 7,
+          "nodes": 29,
+          "edges": 31,
+          "lengthKm": 26.973
+        },
+        {
+          "id": 8,
+          "nodes": 24,
+          "edges": 28,
+          "lengthKm": 21.656
+        },
+        {
+          "id": 9,
+          "nodes": 50,
+          "edges": 71,
+          "lengthKm": 18.869
+        },
+        {
+          "id": 10,
+          "nodes": 85,
+          "edges": 106,
+          "lengthKm": 18.542
+        },
+        {
+          "id": 11,
+          "nodes": 28,
+          "edges": 29,
+          "lengthKm": 12.53
+        },
+        {
+          "id": 12,
+          "nodes": 32,
+          "edges": 37,
+          "lengthKm": 11.126
+        },
+        {
+          "id": 13,
+          "nodes": 25,
+          "edges": 33,
+          "lengthKm": 9.118
+        },
+        {
+          "id": 14,
+          "nodes": 69,
+          "edges": 95,
+          "lengthKm": 8.968
+        },
+        {
+          "id": 15,
+          "nodes": 48,
+          "edges": 50,
+          "lengthKm": 7.293
+        },
+        {
+          "id": 16,
+          "nodes": 28,
+          "edges": 39,
+          "lengthKm": 5.315
+        }
+      ]
+    },
+    {
+      "code": "TR-25",
+      "plate": 25,
+      "nameTr": "Erzurum",
+      "nameEn": "Erzurum",
+      "file": "tr-25-erzurum.ogpx",
+      "bytes": 2922026,
+      "sha256": "ffe53de0ea625a6c02d5d9c0b125b8b259ad77c25076df120c90be98a5c90b58",
+      "bbox": [
+        40.277357,
+        39.158632,
+        42.572316,
+        40.961805
+      ],
+      "dataVersion": "2026-12-06",
+      "nodeCount": 31261,
+      "edgeCount": 39601,
+      "componentCount": 49,
+      "largestComponentId": 0,
+      "components": [
+        {
+          "id": 0,
+          "nodes": 23031,
+          "edges": 30096,
+          "lengthKm": 7220.16
+        },
+        {
+          "id": 1,
+          "nodes": 1361,
+          "edges": 1507,
+          "lengthKm": 1046.97
+        },
+        {
+          "id": 2,
+          "nodes": 1658,
+          "edges": 1980,
+          "lengthKm": 892.367
+        },
+        {
+          "id": 3,
+          "nodes": 1267,
+          "edges": 1422,
+          "lengthKm": 865.384
+        },
+        {
+          "id": 4,
+          "nodes": 956,
+          "edges": 1082,
+          "lengthKm": 668.187
+        },
+        {
+          "id": 5,
+          "nodes": 506,
+          "edges": 592,
+          "lengthKm": 298.585
+        },
+        {
+          "id": 6,
+          "nodes": 99,
+          "edges": 109,
+          "lengthKm": 108.461
+        },
+        {
+          "id": 7,
+          "nodes": 141,
+          "edges": 168,
+          "lengthKm": 73.436
+        },
+        {
+          "id": 8,
+          "nodes": 149,
+          "edges": 174,
+          "lengthKm": 68.545
+        },
+        {
+          "id": 9,
+          "nodes": 109,
+          "edges": 127,
+          "lengthKm": 63.401
+        },
+        {
+          "id": 10,
+          "nodes": 94,
+          "edges": 100,
+          "lengthKm": 59.918
+        },
+        {
+          "id": 11,
+          "nodes": 49,
+          "edges": 50,
+          "lengthKm": 57.659
+        },
+        {
+          "id": 12,
+          "nodes": 80,
+          "edges": 85,
+          "lengthKm": 49.471
+        },
+        {
+          "id": 13,
+          "nodes": 157,
+          "edges": 176,
+          "lengthKm": 49.438
+        },
+        {
+          "id": 14,
+          "nodes": 35,
+          "edges": 37,
+          "lengthKm": 37.3
+        },
+        {
+          "id": 15,
+          "nodes": 30,
+          "edges": 32,
+          "lengthKm": 33.356
+        },
+        {
+          "id": 16,
+          "nodes": 71,
+          "edges": 91,
+          "lengthKm": 29.854
+        },
+        {
+          "id": 17,
+          "nodes": 44,
+          "edges": 51,
+          "lengthKm": 26.264
+        },
+        {
+          "id": 18,
+          "nodes": 31,
+          "edges": 30,
+          "lengthKm": 26.006
+        },
+        {
+          "id": 19,
+          "nodes": 49,
+          "edges": 52,
+          "lengthKm": 23.332
+        },
+        {
+          "id": 20,
+          "nodes": 34,
+          "edges": 37,
+          "lengthKm": 22.012
+        },
+        {
+          "id": 21,
+          "nodes": 65,
+          "edges": 81,
+          "lengthKm": 21.067
+        },
+        {
+          "id": 22,
+          "nodes": 53,
+          "edges": 65,
+          "lengthKm": 18.664
+        },
+        {
+          "id": 23,
+          "nodes": 21,
+          "edges": 21,
+          "lengthKm": 18.031
+        },
+        {
+          "id": 24,
+          "nodes": 103,
+          "edges": 133,
+          "lengthKm": 16.816
+        },
+        {
+          "id": 25,
+          "nodes": 43,
+          "edges": 60,
+          "lengthKm": 16.486
+        },
+        {
+          "id": 26,
+          "nodes": 28,
+          "edges": 29,
+          "lengthKm": 15.593
+        },
+        {
+          "id": 27,
+          "nodes": 47,
+          "edges": 57,
+          "lengthKm": 15.414
+        },
+        {
+          "id": 28,
+          "nodes": 149,
+          "edges": 185,
+          "lengthKm": 14.092
+        },
+        {
+          "id": 29,
+          "nodes": 25,
+          "edges": 25,
+          "lengthKm": 13.706
+        },
+        {
+          "id": 30,
+          "nodes": 38,
+          "edges": 45,
+          "lengthKm": 13.26
+        },
+        {
+          "id": 31,
+          "nodes": 28,
+          "edges": 27,
+          "lengthKm": 12.4
+        },
+        {
+          "id": 32,
+          "nodes": 21,
+          "edges": 22,
+          "lengthKm": 11.871
+        },
+        {
+          "id": 33,
+          "nodes": 19,
+          "edges": 20,
+          "lengthKm": 10.84
+        },
+        {
+          "id": 34,
+          "nodes": 36,
+          "edges": 38,
+          "lengthKm": 9.614
+        },
+        {
+          "id": 35,
+          "nodes": 32,
+          "edges": 37,
+          "lengthKm": 9.411
+        },
+        {
+          "id": 36,
+          "nodes": 22,
+          "edges": 23,
+          "lengthKm": 9.297
+        },
+        {
+          "id": 37,
+          "nodes": 34,
+          "edges": 39,
+          "lengthKm": 8.173
+        },
+        {
+          "id": 38,
+          "nodes": 58,
+          "edges": 88,
+          "lengthKm": 7.652
+        },
+        {
+          "id": 39,
+          "nodes": 50,
+          "edges": 77,
+          "lengthKm": 7.65
+        },
+        {
+          "id": 40,
+          "nodes": 99,
+          "edges": 129,
+          "lengthKm": 7.007
+        },
+        {
+          "id": 41,
+          "nodes": 62,
+          "edges": 69,
+          "lengthKm": 6.605
+        },
+        {
+          "id": 42,
+          "nodes": 44,
+          "edges": 49,
+          "lengthKm": 6.415
+        },
+        {
+          "id": 43,
+          "nodes": 65,
+          "edges": 93,
+          "lengthKm": 5.833
+        },
+        {
+          "id": 44,
+          "nodes": 66,
+          "edges": 80,
+          "lengthKm": 5.693
+        },
+        {
+          "id": 45,
+          "nodes": 28,
+          "edges": 28,
+          "lengthKm": 5.441
+        },
+        {
+          "id": 46,
+          "nodes": 24,
+          "edges": 28,
+          "lengthKm": 5.331
+        },
+        {
+          "id": 47,
+          "nodes": 29,
+          "edges": 33,
+          "lengthKm": 5.018
+        },
+        {
+          "id": 48,
+          "nodes": 21,
+          "edges": 22,
+          "lengthKm": 5.01
+        }
+      ]
+    },
+    {
+      "code": "TR-26",
+      "plate": 26,
+      "nameTr": "Eskişehir",
+      "nameEn": "Eskisehir",
+      "file": "tr-26-eskisehir.ogpx",
+      "bytes": 4382549,
+      "sha256": "5f285a067ab3045ac1de646e9ba1be24d7948757505979cc314d437fd84d880f",
+      "bbox": [
+        29.991549,
+        39.042966,
+        32.010573,
+        40.160866
+      ],
+      "dataVersion": "2026-12-06",
+      "nodeCount": 53689,
+      "edgeCount": 75402,
+      "componentCount": 9,
+      "largestComponentId": 0,
+      "components": [
+        {
+          "id": 0,
+          "nodes": 52330,
+          "edges": 73585,
+          "lengthKm": 13629.799
+        },
+        {
+          "id": 1,
+          "nodes": 1030,
+          "edges": 1389,
+          "lengthKm": 290.403
+        },
+        {
+          "id": 2,
+          "nodes": 71,
+          "edges": 93,
+          "lengthKm": 34.364
+        },
+        {
+          "id": 3,
+          "nodes": 37,
+          "edges": 44,
+          "lengthKm": 20.146
+        },
+        {
+          "id": 4,
+          "nodes": 57,
+          "edges": 72,
+          "lengthKm": 19.723
+        },
+        {
+          "id": 5,
+          "nodes": 28,
+          "edges": 46,
+          "lengthKm": 12.768
+        },
+        {
+          "id": 6,
+          "nodes": 42,
+          "edges": 47,
+          "lengthKm": 8.676
+        },
+        {
+          "id": 7,
+          "nodes": 67,
+          "edges": 93,
+          "lengthKm": 8.387
+        },
+        {
+          "id": 8,
+          "nodes": 27,
+          "edges": 33,
+          "lengthKm": 5.129
+        }
+      ]
+    },
+    {
+      "code": "TR-27",
+      "plate": 27,
+      "nameTr": "Gaziantep",
+      "nameEn": "Gaziantep",
+      "file": "tr-27-gaziantep.ogpx",
+      "bytes": 7870841,
+      "sha256": "f14438dbae4bbe025782676e2f282384b38a6c267316f2bf928f99a8f39ac442",
+      "bbox": [
+        36.444,
+        36.704015,
+        38.078372,
+        37.535982
+      ],
+      "dataVersion": "2026-12-06",
+      "nodeCount": 101596,
+      "edgeCount": 137814,
+      "componentCount": 6,
+      "largestComponentId": 0,
+      "components": [
+        {
+          "id": 0,
+          "nodes": 101477,
+          "edges": 137687,
+          "lengthKm": 22560.013
+        },
+        {
+          "id": 1,
+          "nodes": 23,
+          "edges": 25,
+          "lengthKm": 10.064
+        },
+        {
+          "id": 2,
+          "nodes": 28,
+          "edges": 29,
+          "lengthKm": 8.764
+        },
+        {
+          "id": 3,
+          "nodes": 27,
+          "edges": 26,
+          "lengthKm": 7.912
+        },
+        {
+          "id": 4,
+          "nodes": 22,
+          "edges": 24,
+          "lengthKm": 6.966
+        },
+        {
+          "id": 5,
+          "nodes": 19,
+          "edges": 23,
+          "lengthKm": 5.752
+        }
+      ]
+    },
+    {
+      "code": "TR-28",
+      "plate": 28,
+      "nameTr": "Giresun",
+      "nameEn": "Giresun",
+      "file": "tr-28-giresun.ogpx",
+      "bytes": 3388468,
+      "sha256": "e815091a466b54cd713747ed714a2bad26e1227092c235baa55b7c8d53ea4a36",
+      "bbox": [
+        37.964403,
+        40.058295,
+        39.181424,
+        41.077493
+      ],
+      "dataVersion": "2026-12-06",
+      "nodeCount": 38248,
+      "edgeCount": 43748,
+      "componentCount": 6,
+      "largestComponentId": 0,
+      "components": [
+        {
+          "id": 0,
+          "nodes": 38089,
+          "edges": 43584,
+          "lengthKm": 13453.882
+        },
+        {
+          "id": 1,
+          "nodes": 42,
+          "edges": 46,
+          "lengthKm": 34.033
+        },
+        {
+          "id": 2,
+          "nodes": 27,
+          "edges": 26,
+          "lengthKm": 10.01
+        },
+        {
+          "id": 3,
+          "nodes": 36,
+          "edges": 37,
+          "lengthKm": 7.977
+        },
+        {
+          "id": 4,
+          "nodes": 27,
+          "edges": 28,
+          "lengthKm": 7.458
+        },
+        {
+          "id": 5,
+          "nodes": 27,
+          "edges": 27,
+          "lengthKm": 5.222
+        }
+      ]
+    },
+    {
+      "code": "TR-29",
+      "plate": 29,
+      "nameTr": "Gümüşhane",
+      "nameEn": "Gumushane",
+      "file": "tr-29-gumushane.ogpx",
+      "bytes": 1455315,
+      "sha256": "b73592bab2431defd6df6a8d386d73c37a9d4e338b4cfefab6d3b2830f4a4eed",
+      "bbox": [
+        38.754313,
+        39.889226,
+        40.093391,
+        40.818923
+      ],
+      "dataVersion": "2026-12-06",
+      "nodeCount": 14971,
+      "edgeCount": 17582,
+      "componentCount": 14,
+      "largestComponentId": 0,
+      "components": [
+        {
+          "id": 0,
+          "nodes": 11866,
+          "edges": 13758,
+          "lengthKm": 5583.656
+        },
+        {
+          "id": 1,
+          "nodes": 2035,
+          "edges": 2613,
+          "lengthKm": 802.427
+        },
+        {
+          "id": 2,
+          "nodes": 606,
+          "edges": 710,
+          "lengthKm": 259.539
+        },
+        {
+          "id": 3,
+          "nodes": 143,
+          "edges": 159,
+          "lengthKm": 43.501
+        },
+        {
+          "id": 4,
+          "nodes": 48,
+          "edges": 53,
+          "lengthKm": 17.566
+        },
+        {
+          "id": 5,
+          "nodes": 23,
+          "edges": 22,
+          "lengthKm": 16.969
+        },
+        {
+          "id": 6,
+          "nodes": 51,
+          "edges": 64,
+          "lengthKm": 14.456
+        },
+        {
+          "id": 7,
+          "nodes": 34,
+          "edges": 34,
+          "lengthKm": 14.084
+        },
+        {
+          "id": 8,
+          "nodes": 37,
+          "edges": 37,
+          "lengthKm": 11.84
+        },
+        {
+          "id": 9,
+          "nodes": 24,
+          "edges": 23,
+          "lengthKm": 11.47
+        },
+        {
+          "id": 10,
+          "nodes": 35,
+          "edges": 34,
+          "lengthKm": 10.388
+        },
+        {
+          "id": 11,
+          "nodes": 21,
+          "edges": 20,
+          "lengthKm": 8.274
+        },
+        {
+          "id": 12,
+          "nodes": 29,
+          "edges": 32,
+          "lengthKm": 6.34
+        },
+        {
+          "id": 13,
+          "nodes": 19,
+          "edges": 23,
+          "lengthKm": 5.799
+        }
+      ]
+    },
+    {
+      "code": "TR-30",
+      "plate": 30,
+      "nameTr": "Hakkâri",
+      "nameEn": "Hakkari",
+      "file": "tr-30-hakkari.ogpx",
+      "bytes": 828060,
+      "sha256": "e497f23e6898a979b74f96767fa87d848d3327a49bd9bf4a20ab3eedb7c86055",
+      "bbox": [
+        43.306612,
+        36.96317,
+        44.784841,
+        37.790998
+      ],
+      "dataVersion": "2026-12-06",
+      "nodeCount": 7868,
+      "edgeCount": 9152,
+      "componentCount": 4,
+      "largestComponentId": 0,
+      "components": [
+        {
+          "id": 0,
+          "nodes": 7369,
+          "edges": 8551,
+          "lengthKm": 3723.504
+        },
+        {
+          "id": 1,
+          "nodes": 414,
+          "edges": 496,
+          "lengthKm": 55.347
+        },
+        {
+          "id": 2,
+          "nodes": 30,
+          "edges": 30,
+          "lengthKm": 14.509
+        },
+        {
+          "id": 3,
+          "nodes": 55,
+          "edges": 75,
+          "lengthKm": 7.203
+        }
+      ]
+    },
+    {
+      "code": "TR-31",
+      "plate": 31,
+      "nameTr": "Hatay",
+      "nameEn": "Hatay",
+      "file": "tr-31-hatay.ogpx",
+      "bytes": 7321213,
+      "sha256": "c71e467d8c61349858ed93cffbd2c772f5ae51e2296b9b0fcfac3bb1a7f3d648",
+      "bbox": [
+        35.780873,
+        35.806077,
+        36.698896,
+        37.027309
+      ],
+      "dataVersion": "2026-12-06",
+      "nodeCount": 96924,
+      "edgeCount": 123469,
+      "componentCount": 11,
+      "largestComponentId": 0,
+      "components": [
+        {
+          "id": 0,
+          "nodes": 96189,
+          "edges": 122592,
+          "lengthKm": 19797.299
+        },
+        {
+          "id": 1,
+          "nodes": 197,
+          "edges": 222,
+          "lengthKm": 44.594
+        },
+        {
+          "id": 2,
+          "nodes": 48,
+          "edges": 57,
+          "lengthKm": 22.738
+        },
+        {
+          "id": 3,
+          "nodes": 63,
+          "edges": 72,
+          "lengthKm": 22.215
+        },
+        {
+          "id": 4,
+          "nodes": 24,
+          "edges": 24,
+          "lengthKm": 19.948
+        },
+        {
+          "id": 5,
+          "nodes": 70,
+          "edges": 88,
+          "lengthKm": 18.149
+        },
+        {
+          "id": 6,
+          "nodes": 119,
+          "edges": 142,
+          "lengthKm": 13.325
+        },
+        {
+          "id": 7,
+          "nodes": 55,
+          "edges": 65,
+          "lengthKm": 11.997
+        },
+        {
+          "id": 8,
+          "nodes": 99,
+          "edges": 138,
+          "lengthKm": 9.722
+        },
+        {
+          "id": 9,
+          "nodes": 25,
+          "edges": 24,
+          "lengthKm": 8.648
+        },
+        {
+          "id": 10,
+          "nodes": 35,
+          "edges": 45,
+          "lengthKm": 6.937
+        }
+      ]
+    },
+    {
+      "code": "TR-32",
+      "plate": 32,
+      "nameTr": "Isparta",
+      "nameEn": "Isparta",
+      "file": "tr-32-isparta.ogpx",
+      "bytes": 3500329,
+      "sha256": "b9b954962d2afd50f3ccc6db8f3391fcc8d41162689d3d0a891544cd7c2c7135",
+      "bbox": [
+        30.150602,
+        37.34479,
+        31.50559,
+        38.499973
+      ],
+      "dataVersion": "2026-12-06",
+      "nodeCount": 42742,
+      "edgeCount": 60176,
+      "componentCount": 3,
+      "largestComponentId": 0,
+      "components": [
+        {
+          "id": 0,
+          "nodes": 42626,
+          "edges": 60040,
+          "lengthKm": 9369.616
+        },
+        {
+          "id": 1,
+          "nodes": 23,
+          "edges": 23,
+          "lengthKm": 21.383
+        },
+        {
+          "id": 2,
+          "nodes": 93,
+          "edges": 113,
+          "lengthKm": 5.875
+        }
+      ]
+    },
+    {
+      "code": "TR-33",
+      "plate": 33,
+      "nameTr": "Mersin",
+      "nameEn": "Mersin",
+      "file": "tr-33-mersin.ogpx",
+      "bytes": 7968920,
+      "sha256": "4d28ae33979ff33f2630ffda9cf620f58920b67da70435edf0e4ba3037dfe226",
+      "bbox": [
+        32.538288,
+        36.020614,
+        35.146085,
+        37.404371
+      ],
+      "dataVersion": "2026-12-06",
+      "nodeCount": 97215,
+      "edgeCount": 128513,
+      "componentCount": 13,
+      "largestComponentId": 0,
+      "components": [
+        {
+          "id": 0,
+          "nodes": 96481,
+          "edges": 127645,
+          "lengthKm": 24872.211
+        },
+        {
+          "id": 1,
+          "nodes": 49,
+          "edges": 55,
+          "lengthKm": 109.392
+        },
+        {
+          "id": 2,
+          "nodes": 98,
+          "edges": 111,
+          "lengthKm": 51.475
+        },
+        {
+          "id": 3,
+          "nodes": 62,
+          "edges": 66,
+          "lengthKm": 29.993
+        },
+        {
+          "id": 4,
+          "nodes": 47,
+          "edges": 55,
+          "lengthKm": 24.599
+        },
+        {
+          "id": 5,
+          "nodes": 20,
+          "edges": 21,
+          "lengthKm": 17.258
+        },
+        {
+          "id": 6,
+          "nodes": 119,
+          "edges": 168,
+          "lengthKm": 15.492
+        },
+        {
+          "id": 7,
+          "nodes": 61,
+          "edges": 72,
+          "lengthKm": 13.979
+        },
+        {
+          "id": 8,
+          "nodes": 46,
+          "edges": 53,
+          "lengthKm": 10.554
+        },
+        {
+          "id": 9,
+          "nodes": 79,
+          "edges": 88,
+          "lengthKm": 8.696
+        },
+        {
+          "id": 10,
+          "nodes": 81,
+          "edges": 94,
+          "lengthKm": 6.967
+        },
+        {
+          "id": 11,
+          "nodes": 29,
+          "edges": 34,
+          "lengthKm": 6.933
+        },
+        {
+          "id": 12,
+          "nodes": 43,
+          "edges": 51,
+          "lengthKm": 6.305
+        }
+      ]
+    },
+    {
+      "code": "TR-34",
+      "plate": 34,
+      "nameTr": "İstanbul",
+      "nameEn": "Istanbul",
+      "file": "tr-34-istanbul.ogpx",
+      "bytes": 27057737,
+      "sha256": "96d80656a03675e71601fbc79cd749640cdd90bf211cc16067a3fd4d5fdc8c3f",
+      "bbox": [
+        27.972688,
+        40.802816,
+        29.938121,
+        41.582233
+      ],
+      "dataVersion": "2026-12-06",
+      "nodeCount": 370466,
+      "edgeCount": 515312,
+      "componentCount": 31,
+      "largestComponentId": 0,
+      "components": [
+        {
+          "id": 0,
+          "nodes": 222597,
+          "edges": 309592,
+          "lengthKm": 24382.07
+        },
+        {
+          "id": 1,
+          "nodes": 140469,
+          "edges": 195427,
+          "lengthKm": 14555.251
+        },
+        {
+          "id": 2,
+          "nodes": 2413,
+          "edges": 3444,
+          "lengthKm": 340.97
+        },
+        {
+          "id": 3,
+          "nodes": 1053,
+          "edges": 1460,
+          "lengthKm": 102.178
+        },
+        {
+          "id": 4,
+          "nodes": 567,
+          "edges": 774,
+          "lengthKm": 69.72
+        },
+        {
+          "id": 5,
+          "nodes": 210,
+          "edges": 298,
+          "lengthKm": 65.04
+        },
+        {
+          "id": 6,
+          "nodes": 587,
+          "edges": 901,
+          "lengthKm": 56.422
+        },
+        {
+          "id": 7,
+          "nodes": 64,
+          "edges": 63,
+          "lengthKm": 34.471
+        },
+        {
+          "id": 8,
+          "nodes": 229,
+          "edges": 326,
+          "lengthKm": 29.907
+        },
+        {
+          "id": 9,
+          "nodes": 331,
+          "edges": 429,
+          "lengthKm": 22.979
+        },
+        {
+          "id": 10,
+          "nodes": 146,
+          "edges": 222,
+          "lengthKm": 21.826
+        },
+        {
+          "id": 11,
+          "nodes": 417,
+          "edges": 544,
+          "lengthKm": 20.824
+        },
+        {
+          "id": 12,
+          "nodes": 140,
+          "edges": 185,
+          "lengthKm": 18.981
+        },
+        {
+          "id": 13,
+          "nodes": 81,
+          "edges": 100,
+          "lengthKm": 12.8
+        },
+        {
+          "id": 14,
+          "nodes": 50,
+          "edges": 58,
+          "lengthKm": 11.991
+        },
+        {
+          "id": 15,
+          "nodes": 52,
+          "edges": 71,
+          "lengthKm": 11.852
+        },
+        {
+          "id": 16,
+          "nodes": 164,
+          "edges": 194,
+          "lengthKm": 11.267
+        },
+        {
+          "id": 17,
+          "nodes": 95,
+          "edges": 142,
+          "lengthKm": 9.488
+        },
+        {
+          "id": 18,
+          "nodes": 100,
+          "edges": 145,
+          "lengthKm": 9.394
+        },
+        {
+          "id": 19,
+          "nodes": 94,
+          "edges": 135,
+          "lengthKm": 9.011
+        },
+        {
+          "id": 20,
+          "nodes": 22,
+          "edges": 24,
+          "lengthKm": 8.64
+        },
+        {
+          "id": 21,
+          "nodes": 35,
+          "edges": 42,
+          "lengthKm": 7.465
+        },
+        {
+          "id": 22,
+          "nodes": 55,
+          "edges": 68,
+          "lengthKm": 7.176
+        },
+        {
+          "id": 23,
+          "nodes": 148,
+          "edges": 193,
+          "lengthKm": 6.498
+        },
+        {
+          "id": 24,
+          "nodes": 49,
+          "edges": 56,
+          "lengthKm": 6.352
+        },
+        {
+          "id": 25,
+          "nodes": 72,
+          "edges": 88,
+          "lengthKm": 6.067
+        },
+        {
+          "id": 26,
+          "nodes": 32,
+          "edges": 45,
+          "lengthKm": 5.671
+        },
+        {
+          "id": 27,
+          "nodes": 23,
+          "edges": 25,
+          "lengthKm": 5.418
+        },
+        {
+          "id": 28,
+          "nodes": 65,
+          "edges": 91,
+          "lengthKm": 5.387
+        },
+        {
+          "id": 29,
+          "nodes": 37,
+          "edges": 55,
+          "lengthKm": 5.21
+        },
+        {
+          "id": 30,
+          "nodes": 69,
+          "edges": 115,
+          "lengthKm": 5.205
+        }
+      ]
+    },
+    {
+      "code": "TR-35",
+      "plate": 35,
+      "nameTr": "İzmir",
+      "nameEn": "Izmir",
+      "file": "tr-35-izmir.ogpx",
+      "bytes": 16012618,
+      "sha256": "5be917c978e1e6bfdcb97724cb638a258a85e318d3dc2a88f0c8ff410676d7ea",
+      "bbox": [
+        26.231468,
+        37.823531,
+        28.488098,
+        39.377315
+      ],
+      "dataVersion": "2026-12-06",
+      "nodeCount": 206582,
+      "edgeCount": 286242,
+      "componentCount": 19,
+      "largestComponentId": 0,
+      "components": [
+        {
+          "id": 0,
+          "nodes": 189467,
+          "edges": 262892,
+          "lengthKm": 32319.156
+        },
+        {
+          "id": 1,
+          "nodes": 14783,
+          "edges": 20204,
+          "lengthKm": 2494.246
+        },
+        {
+          "id": 2,
+          "nodes": 1092,
+          "edges": 1579,
+          "lengthKm": 130.022
+        },
+        {
+          "id": 3,
+          "nodes": 262,
+          "edges": 339,
+          "lengthKm": 69.564
+        },
+        {
+          "id": 4,
+          "nodes": 236,
+          "edges": 296,
+          "lengthKm": 50.806
+        },
+        {
+          "id": 5,
+          "nodes": 119,
+          "edges": 143,
+          "lengthKm": 19.659
+        },
+        {
+          "id": 6,
+          "nodes": 129,
+          "edges": 168,
+          "lengthKm": 17.867
+        },
+        {
+          "id": 7,
+          "nodes": 54,
+          "edges": 65,
+          "lengthKm": 14.28
+        },
+        {
+          "id": 8,
+          "nodes": 64,
+          "edges": 94,
+          "lengthKm": 13.589
+        },
+        {
+          "id": 9,
+          "nodes": 88,
+          "edges": 113,
+          "lengthKm": 10.954
+        },
+        {
+          "id": 10,
+          "nodes": 46,
+          "edges": 63,
+          "lengthKm": 10.558
+        },
+        {
+          "id": 11,
+          "nodes": 35,
+          "edges": 38,
+          "lengthKm": 10.444
+        },
+        {
+          "id": 12,
+          "nodes": 28,
+          "edges": 32,
+          "lengthKm": 9.541
+        },
+        {
+          "id": 13,
+          "nodes": 26,
+          "edges": 29,
+          "lengthKm": 9.398
+        },
+        {
+          "id": 14,
+          "nodes": 23,
+          "edges": 22,
+          "lengthKm": 8.749
+        },
+        {
+          "id": 15,
+          "nodes": 16,
+          "edges": 21,
+          "lengthKm": 6.752
+        },
+        {
+          "id": 16,
+          "nodes": 65,
+          "edges": 84,
+          "lengthKm": 5.807
+        },
+        {
+          "id": 17,
+          "nodes": 18,
+          "edges": 20,
+          "lengthKm": 5.513
+        },
+        {
+          "id": 18,
+          "nodes": 31,
+          "edges": 40,
+          "lengthKm": 5.386
+        }
+      ]
+    },
+    {
+      "code": "TR-36",
+      "plate": 36,
+      "nameTr": "Kars",
+      "nameEn": "Kars",
+      "file": "tr-36-kars.ogpx",
+      "bytes": 1010156,
+      "sha256": "5b733f5b4154a906097bd2a82234ab22be081f99398467a504ac771acc5c4a71",
+      "bbox": [
+        42.171358,
+        39.960277,
+        43.748256,
+        41.095772
+      ],
+      "dataVersion": "2026-12-06",
+      "nodeCount": 10819,
+      "edgeCount": 13467,
+      "componentCount": 8,
+      "largestComponentId": 0,
+      "components": [
+        {
+          "id": 0,
+          "nodes": 10491,
+          "edges": 13093,
+          "lengthKm": 4875.249
+        },
+        {
+          "id": 1,
+          "nodes": 132,
+          "edges": 146,
+          "lengthKm": 48.552
+        },
+        {
+          "id": 2,
+          "nodes": 48,
+          "edges": 56,
+          "lengthKm": 18.896
+        },
+        {
+          "id": 3,
+          "nodes": 46,
+          "edges": 59,
+          "lengthKm": 18.084
+        },
+        {
+          "id": 4,
+          "nodes": 19,
+          "edges": 21,
+          "lengthKm": 13.169
+        },
+        {
+          "id": 5,
+          "nodes": 29,
+          "edges": 33,
+          "lengthKm": 11.266
+        },
+        {
+          "id": 6,
+          "nodes": 22,
+          "edges": 23,
+          "lengthKm": 9.127
+        },
+        {
+          "id": 7,
+          "nodes": 32,
+          "edges": 36,
+          "lengthKm": 5.787
+        }
+      ]
+    },
+    {
+      "code": "TR-37",
+      "plate": 37,
+      "nameTr": "Kastamonu",
+      "nameEn": "Kastamonu",
+      "file": "tr-37-kastamonu.ogpx",
+      "bytes": 3921482,
+      "sha256": "3b220ad32de8a46e9d48b0db0f6a6f1251eb7bd2e438fee0e39f2f3484ee93a0",
+      "bbox": [
+        32.749838,
+        40.847356,
+        34.604892,
+        42.019392
+      ],
+      "dataVersion": "2026-12-06",
+      "nodeCount": 41095,
+      "edgeCount": 50253,
+      "componentCount": 25,
+      "largestComponentId": 0,
+      "components": [
+        {
+          "id": 0,
+          "nodes": 38652,
+          "edges": 47493,
+          "lengthKm": 16054.869
+        },
+        {
+          "id": 1,
+          "nodes": 1234,
+          "edges": 1407,
+          "lengthKm": 606.428
+        },
+        {
+          "id": 2,
+          "nodes": 172,
+          "edges": 204,
+          "lengthKm": 106.523
+        },
+        {
+          "id": 3,
+          "nodes": 213,
+          "edges": 241,
+          "lengthKm": 67.189
+        },
+        {
+          "id": 4,
+          "nodes": 82,
+          "edges": 85,
+          "lengthKm": 46.509
+        },
+        {
+          "id": 5,
+          "nodes": 38,
+          "edges": 39,
+          "lengthKm": 34.598
+        },
+        {
+          "id": 6,
+          "nodes": 49,
+          "edges": 52,
+          "lengthKm": 30.389
+        },
+        {
+          "id": 7,
+          "nodes": 32,
+          "edges": 31,
+          "lengthKm": 28.904
+        },
+        {
+          "id": 8,
+          "nodes": 61,
+          "edges": 63,
+          "lengthKm": 23.412
+        },
+        {
+          "id": 9,
+          "nodes": 20,
+          "edges": 22,
+          "lengthKm": 19.354
+        },
+        {
+          "id": 10,
+          "nodes": 30,
+          "edges": 31,
+          "lengthKm": 14.975
+        },
+        {
+          "id": 11,
+          "nodes": 83,
+          "edges": 92,
+          "lengthKm": 14.083
+        },
+        {
+          "id": 12,
+          "nodes": 25,
+          "edges": 26,
+          "lengthKm": 12.438
+        },
+        {
+          "id": 13,
+          "nodes": 39,
+          "edges": 38,
+          "lengthKm": 12.312
+        },
+        {
+          "id": 14,
+          "nodes": 42,
+          "edges": 55,
+          "lengthKm": 12.235
+        },
+        {
+          "id": 15,
+          "nodes": 23,
+          "edges": 24,
+          "lengthKm": 11.548
+        },
+        {
+          "id": 16,
+          "nodes": 21,
+          "edges": 20,
+          "lengthKm": 10.763
+        },
+        {
+          "id": 17,
+          "nodes": 29,
+          "edges": 30,
+          "lengthKm": 10.258
+        },
+        {
+          "id": 18,
+          "nodes": 80,
+          "edges": 105,
+          "lengthKm": 9.578
+        },
+        {
+          "id": 19,
+          "nodes": 29,
+          "edges": 40,
+          "lengthKm": 9.096
+        },
+        {
+          "id": 20,
+          "nodes": 21,
+          "edges": 20,
+          "lengthKm": 8.804
+        },
+        {
+          "id": 21,
+          "nodes": 28,
+          "edges": 37,
+          "lengthKm": 8.151
+        },
+        {
+          "id": 22,
+          "nodes": 21,
+          "edges": 22,
+          "lengthKm": 7.535
+        },
+        {
+          "id": 23,
+          "nodes": 42,
+          "edges": 45,
+          "lengthKm": 6.405
+        },
+        {
+          "id": 24,
+          "nodes": 29,
+          "edges": 31,
+          "lengthKm": 5.641
+        }
+      ]
+    },
+    {
+      "code": "TR-38",
+      "plate": 38,
+      "nameTr": "Kayseri",
+      "nameEn": "Kayseri",
+      "file": "tr-38-kayseri.ogpx",
+      "bytes": 9017121,
+      "sha256": "58e40702aa53cb917a42d94abc4213dde724093c13cef45ccf90da2643ba80f0",
+      "bbox": [
+        34.850704,
+        37.69627,
+        36.939751,
+        39.305306
+      ],
+      "dataVersion": "2026-12-06",
+      "nodeCount": 113900,
+      "edgeCount": 146875,
+      "componentCount": 16,
+      "largestComponentId": 0,
+      "components": [
+        {
+          "id": 0,
+          "nodes": 111604,
+          "edges": 144147,
+          "lengthKm": 30312.409
+        },
+        {
+          "id": 1,
+          "nodes": 1685,
+          "edges": 2017,
+          "lengthKm": 1133.831
+        },
+        {
+          "id": 2,
+          "nodes": 62,
+          "edges": 72,
+          "lengthKm": 53.089
+        },
+        {
+          "id": 3,
+          "nodes": 81,
+          "edges": 92,
+          "lengthKm": 51.729
+        },
+        {
+          "id": 4,
+          "nodes": 77,
+          "edges": 85,
+          "lengthKm": 39.712
+        },
+        {
+          "id": 5,
+          "nodes": 43,
+          "edges": 45,
+          "lengthKm": 33.376
+        },
+        {
+          "id": 6,
+          "nodes": 57,
+          "edges": 81,
+          "lengthKm": 24.147
+        },
+        {
+          "id": 7,
+          "nodes": 32,
+          "edges": 32,
+          "lengthKm": 15.907
+        },
+        {
+          "id": 8,
+          "nodes": 41,
+          "edges": 47,
+          "lengthKm": 11.989
+        },
+        {
+          "id": 9,
+          "nodes": 21,
+          "edges": 20,
+          "lengthKm": 11.124
+        },
+        {
+          "id": 10,
+          "nodes": 21,
+          "edges": 21,
+          "lengthKm": 8.625
+        },
+        {
+          "id": 11,
+          "nodes": 79,
+          "edges": 109,
+          "lengthKm": 8.583
+        },
+        {
+          "id": 12,
+          "nodes": 20,
+          "edges": 20,
+          "lengthKm": 8.109
+        },
+        {
+          "id": 13,
+          "nodes": 26,
+          "edges": 28,
+          "lengthKm": 6.89
+        },
+        {
+          "id": 14,
+          "nodes": 22,
+          "edges": 25,
+          "lengthKm": 5.055
+        },
+        {
+          "id": 15,
+          "nodes": 29,
+          "edges": 34,
+          "lengthKm": 5.034
+        }
+      ]
+    },
+    {
+      "code": "TR-39",
+      "plate": 39,
+      "nameTr": "Kırklareli",
+      "nameEn": "Kirklareli",
+      "file": "tr-39-kirklareli.ogpx",
+      "bytes": 4531543,
+      "sha256": "e0c4e2e7e5302481f59527456113adc6ccb116bfc1a25688365840d4b1cfbe68",
+      "bbox": [
+        26.873066,
+        41.222674,
+        28.12473,
+        42.087331
+      ],
+      "dataVersion": "2026-12-06",
+      "nodeCount": 57337,
+      "edgeCount": 72417,
+      "componentCount": 16,
+      "largestComponentId": 0,
+      "components": [
+        {
+          "id": 0,
+          "nodes": 56659,
+          "edges": 71626,
+          "lengthKm": 14971.642
+        },
+        {
+          "id": 1,
+          "nodes": 54,
+          "edges": 58,
+          "lengthKm": 21.2
+        },
+        {
+          "id": 2,
+          "nodes": 103,
+          "edges": 122,
+          "lengthKm": 21.067
+        },
+        {
+          "id": 3,
+          "nodes": 54,
+          "edges": 55,
+          "lengthKm": 17.142
+        },
+        {
+          "id": 4,
+          "nodes": 25,
+          "edges": 28,
+          "lengthKm": 11.632
+        },
+        {
+          "id": 5,
+          "nodes": 77,
+          "edges": 100,
+          "lengthKm": 11.207
+        },
+        {
+          "id": 6,
+          "nodes": 41,
+          "edges": 43,
+          "lengthKm": 10.538
+        },
+        {
+          "id": 7,
+          "nodes": 27,
+          "edges": 28,
+          "lengthKm": 9.842
+        },
+        {
+          "id": 8,
+          "nodes": 24,
+          "edges": 26,
+          "lengthKm": 8.807
+        },
+        {
+          "id": 9,
+          "nodes": 23,
+          "edges": 24,
+          "lengthKm": 6.294
+        },
+        {
+          "id": 10,
+          "nodes": 19,
+          "edges": 25,
+          "lengthKm": 5.795
+        },
+        {
+          "id": 11,
+          "nodes": 55,
+          "edges": 70,
+          "lengthKm": 5.641
+        },
+        {
+          "id": 12,
+          "nodes": 66,
+          "edges": 82,
+          "lengthKm": 5.599
+        },
+        {
+          "id": 13,
+          "nodes": 24,
+          "edges": 26,
+          "lengthKm": 5.365
+        },
+        {
+          "id": 14,
+          "nodes": 36,
+          "edges": 44,
+          "lengthKm": 5.293
+        },
+        {
+          "id": 15,
+          "nodes": 50,
+          "edges": 60,
+          "lengthKm": 5.291
+        }
+      ]
+    },
+    {
+      "code": "TR-40",
+      "plate": 40,
+      "nameTr": "Kırşehir",
+      "nameEn": "Kirsehir",
+      "file": "tr-40-kirsehir.ogpx",
+      "bytes": 1412135,
+      "sha256": "80b54cb599cf16514c21ef24d0efb0d138fb6fcc0d1b1a563cb7e5829c950c8f",
+      "bbox": [
+        33.431935,
+        38.822652,
+        34.700465,
+        39.792353
+      ],
+      "dataVersion": "2026-12-06",
+      "nodeCount": 17129,
+      "edgeCount": 23634,
+      "componentCount": 5,
+      "largestComponentId": 0,
+      "components": [
+        {
+          "id": 0,
+          "nodes": 16924,
+          "edges": 23363,
+          "lengthKm": 5233.298
+        },
+        {
+          "id": 1,
+          "nodes": 116,
+          "edges": 166,
+          "lengthKm": 18.625
+        },
+        {
+          "id": 2,
+          "nodes": 33,
+          "edges": 43,
+          "lengthKm": 10.725
+        },
+        {
+          "id": 3,
+          "nodes": 27,
+          "edges": 30,
+          "lengthKm": 10.611
+        },
+        {
+          "id": 4,
+          "nodes": 29,
+          "edges": 32,
+          "lengthKm": 7.385
+        }
+      ]
+    },
+    {
+      "code": "TR-41",
+      "plate": 41,
+      "nameTr": "Kocaeli",
+      "nameEn": "Kocaeli",
+      "file": "tr-41-kocaeli.ogpx",
+      "bytes": 7379462,
+      "sha256": "5f67cffe50ac056ed9e8807cf04c951ad3c69fb2b20379cb4abace3d591b0f1e",
+      "bbox": [
+        29.334059,
+        40.525696,
+        30.366546,
+        41.209086
+      ],
+      "dataVersion": "2026-12-06",
+      "nodeCount": 98728,
+      "edgeCount": 135657,
+      "componentCount": 4,
+      "largestComponentId": 0,
+      "components": [
+        {
+          "id": 0,
+          "nodes": 98595,
+          "edges": 135493,
+          "lengthKm": 13478.684
+        },
+        {
+          "id": 1,
+          "nodes": 68,
+          "edges": 86,
+          "lengthKm": 9.886
+        },
+        {
+          "id": 2,
+          "nodes": 40,
+          "edges": 48,
+          "lengthKm": 7.186
+        },
+        {
+          "id": 3,
+          "nodes": 25,
+          "edges": 30,
+          "lengthKm": 6.134
+        }
+      ]
+    },
+    {
+      "code": "TR-42",
+      "plate": 42,
+      "nameTr": "Konya",
+      "nameEn": "Konya",
+      "file": "tr-42-konya.ogpx",
+      "bytes": 11752887,
+      "sha256": "d51402d4c2560e382e3c56924d54bf4b9c151686d6a139067531e138c1f71bf2",
+      "bbox": [
+        31.274977,
+        36.739238,
+        34.461928,
+        39.281706
+      ],
+      "dataVersion": "2026-12-06",
+      "nodeCount": 146676,
+      "edgeCount": 205878,
+      "componentCount": 32,
+      "largestComponentId": 0,
+      "components": [
+        {
+          "id": 0,
+          "nodes": 144470,
+          "edges": 202913,
+          "lengthKm": 38239.974
+        },
+        {
+          "id": 1,
+          "nodes": 246,
+          "edges": 337,
+          "lengthKm": 50.805
+        },
+        {
+          "id": 2,
+          "nodes": 170,
+          "edges": 247,
+          "lengthKm": 32.014
+        },
+        {
+          "id": 3,
+          "nodes": 46,
+          "edges": 55,
+          "lengthKm": 30.02
+        },
+        {
+          "id": 4,
+          "nodes": 115,
+          "edges": 162,
+          "lengthKm": 24.249
+        },
+        {
+          "id": 5,
+          "nodes": 74,
+          "edges": 96,
+          "lengthKm": 23.699
+        },
+        {
+          "id": 6,
+          "nodes": 26,
+          "edges": 29,
+          "lengthKm": 23.152
+        },
+        {
+          "id": 7,
+          "nodes": 168,
+          "edges": 254,
+          "lengthKm": 23.112
+        },
+        {
+          "id": 8,
+          "nodes": 41,
+          "edges": 49,
+          "lengthKm": 23.03
+        },
+        {
+          "id": 9,
+          "nodes": 142,
+          "edges": 196,
+          "lengthKm": 23.025
+        },
+        {
+          "id": 10,
+          "nodes": 92,
+          "edges": 104,
+          "lengthKm": 22.53
+        },
+        {
+          "id": 11,
+          "nodes": 65,
+          "edges": 82,
+          "lengthKm": 21.546
+        },
+        {
+          "id": 12,
+          "nodes": 124,
+          "edges": 155,
+          "lengthKm": 20.487
+        },
+        {
+          "id": 13,
+          "nodes": 87,
+          "edges": 115,
+          "lengthKm": 18.425
+        },
+        {
+          "id": 14,
+          "nodes": 67,
+          "edges": 95,
+          "lengthKm": 15.772
+        },
+        {
+          "id": 15,
+          "nodes": 82,
+          "edges": 111,
+          "lengthKm": 15.025
+        },
+        {
+          "id": 16,
+          "nodes": 20,
+          "edges": 23,
+          "lengthKm": 12.47
+        },
+        {
+          "id": 17,
+          "nodes": 41,
+          "edges": 55,
+          "lengthKm": 12.411
+        },
+        {
+          "id": 18,
+          "nodes": 80,
+          "edges": 112,
+          "lengthKm": 12.179
+        },
+        {
+          "id": 19,
+          "nodes": 79,
+          "edges": 107,
+          "lengthKm": 11.144
+        },
+        {
+          "id": 20,
+          "nodes": 24,
+          "edges": 28,
+          "lengthKm": 9.401
+        },
+        {
+          "id": 21,
+          "nodes": 46,
+          "edges": 61,
+          "lengthKm": 8.645
+        },
+        {
+          "id": 22,
+          "nodes": 23,
+          "edges": 25,
+          "lengthKm": 8.562
+        },
+        {
+          "id": 23,
+          "nodes": 16,
+          "edges": 22,
+          "lengthKm": 8.365
+        },
+        {
+          "id": 24,
+          "nodes": 53,
+          "edges": 70,
+          "lengthKm": 8.311
+        },
+        {
+          "id": 25,
+          "nodes": 76,
+          "edges": 110,
+          "lengthKm": 8.296
+        },
+        {
+          "id": 26,
+          "nodes": 71,
+          "edges": 89,
+          "lengthKm": 7.845
+        },
+        {
+          "id": 27,
+          "nodes": 23,
+          "edges": 34,
+          "lengthKm": 7.576
+        },
+        {
+          "id": 28,
+          "nodes": 22,
+          "edges": 33,
+          "lengthKm": 6.833
+        },
+        {
+          "id": 29,
+          "nodes": 43,
+          "edges": 58,
+          "lengthKm": 6.778
+        },
+        {
+          "id": 30,
+          "nodes": 24,
+          "edges": 29,
+          "lengthKm": 5.588
+        },
+        {
+          "id": 31,
+          "nodes": 20,
+          "edges": 22,
+          "lengthKm": 5.025
+        }
+      ]
+    },
+    {
+      "code": "TR-43",
+      "plate": 43,
+      "nameTr": "Kütahya",
+      "nameEn": "Kutahya",
+      "file": "tr-43-kutahya.ogpx",
+      "bytes": 3182969,
+      "sha256": "dd62624fdff0a20b56e20483bc94761e8b4b7f5f777a05d82e8e6e2d11ef33c8",
+      "bbox": [
+        28.611922,
+        38.790872,
+        30.43826,
+        39.865485
+      ],
+      "dataVersion": "2026-12-06",
+      "nodeCount": 36897,
+      "edgeCount": 50187,
+      "componentCount": 9,
+      "largestComponentId": 0,
+      "components": [
+        {
+          "id": 0,
+          "nodes": 36424,
+          "edges": 49611,
+          "lengthKm": 11255.695
+        },
+        {
+          "id": 1,
+          "nodes": 176,
+          "edges": 234,
+          "lengthKm": 45.509
+        },
+        {
+          "id": 2,
+          "nodes": 76,
+          "edges": 84,
+          "lengthKm": 32.296
+        },
+        {
+          "id": 3,
+          "nodes": 40,
+          "edges": 47,
+          "lengthKm": 18.953
+        },
+        {
+          "id": 4,
+          "nodes": 29,
+          "edges": 32,
+          "lengthKm": 10.507
+        },
+        {
+          "id": 5,
+          "nodes": 43,
+          "edges": 50,
+          "lengthKm": 9.998
+        },
+        {
+          "id": 6,
+          "nodes": 42,
+          "edges": 44,
+          "lengthKm": 9.908
+        },
+        {
+          "id": 7,
+          "nodes": 43,
+          "edges": 53,
+          "lengthKm": 8.274
+        },
+        {
+          "id": 8,
+          "nodes": 24,
+          "edges": 32,
+          "lengthKm": 5.986
+        }
+      ]
+    },
+    {
+      "code": "TR-44",
+      "plate": 44,
+      "nameTr": "Malatya",
+      "nameEn": "Malatya",
+      "file": "tr-44-malatya.ogpx",
+      "bytes": 4774055,
+      "sha256": "12addd2cd60405ebe4fd3d3644f1039f86529503cdde9e3cf1afa936ec69060a",
+      "bbox": [
+        37.284905,
+        37.886775,
+        39.147498,
+        39.140491
+      ],
+      "dataVersion": "2026-12-06",
+      "nodeCount": 56952,
+      "edgeCount": 71232,
+      "componentCount": 24,
+      "largestComponentId": 0,
+      "components": [
+        {
+          "id": 0,
+          "nodes": 54715,
+          "edges": 68609,
+          "lengthKm": 16419.974
+        },
+        {
+          "id": 1,
+          "nodes": 474,
+          "edges": 545,
+          "lengthKm": 167.164
+        },
+        {
+          "id": 2,
+          "nodes": 228,
+          "edges": 263,
+          "lengthKm": 160.012
+        },
+        {
+          "id": 3,
+          "nodes": 387,
+          "edges": 434,
+          "lengthKm": 127.55
+        },
+        {
+          "id": 4,
+          "nodes": 74,
+          "edges": 77,
+          "lengthKm": 61.109
+        },
+        {
+          "id": 5,
+          "nodes": 103,
+          "edges": 143,
+          "lengthKm": 28.074
+        },
+        {
+          "id": 6,
+          "nodes": 147,
+          "edges": 206,
+          "lengthKm": 24.657
+        },
+        {
+          "id": 7,
+          "nodes": 38,
+          "edges": 40,
+          "lengthKm": 24.503
+        },
+        {
+          "id": 8,
+          "nodes": 132,
+          "edges": 182,
+          "lengthKm": 24.482
+        },
+        {
+          "id": 9,
+          "nodes": 44,
+          "edges": 45,
+          "lengthKm": 21.347
+        },
+        {
+          "id": 10,
+          "nodes": 29,
+          "edges": 31,
+          "lengthKm": 18.929
+        },
+        {
+          "id": 11,
+          "nodes": 115,
+          "edges": 132,
+          "lengthKm": 18.891
+        },
+        {
+          "id": 12,
+          "nodes": 53,
+          "edges": 58,
+          "lengthKm": 15.84
+        },
+        {
+          "id": 13,
+          "nodes": 52,
+          "edges": 55,
+          "lengthKm": 15.436
+        },
+        {
+          "id": 14,
+          "nodes": 72,
+          "edges": 86,
+          "lengthKm": 13.097
+        },
+        {
+          "id": 15,
+          "nodes": 47,
+          "edges": 48,
+          "lengthKm": 12.397
+        },
+        {
+          "id": 16,
+          "nodes": 21,
+          "edges": 20,
+          "lengthKm": 10.606
+        },
+        {
+          "id": 17,
+          "nodes": 28,
+          "edges": 29,
+          "lengthKm": 9.925
+        },
+        {
+          "id": 18,
+          "nodes": 49,
+          "edges": 71,
+          "lengthKm": 9.386
+        },
+        {
+          "id": 19,
+          "nodes": 40,
+          "edges": 41,
+          "lengthKm": 8.469
+        },
+        {
+          "id": 20,
+          "nodes": 34,
+          "edges": 41,
+          "lengthKm": 8.1
+        },
+        {
+          "id": 21,
+          "nodes": 24,
+          "edges": 28,
+          "lengthKm": 7.469
+        },
+        {
+          "id": 22,
+          "nodes": 20,
+          "edges": 22,
+          "lengthKm": 6.2
+        },
+        {
+          "id": 23,
+          "nodes": 26,
+          "edges": 26,
+          "lengthKm": 5.998
+        }
+      ]
+    },
+    {
+      "code": "TR-45",
+      "plate": 45,
+      "nameTr": "Manisa",
+      "nameEn": "Manisa",
+      "file": "tr-45-manisa.ogpx",
+      "bytes": 5490485,
+      "sha256": "d63c301331955ffe8983ce8c1de04b13eea2603376ac7661dcb3f97e0792ae70",
+      "bbox": [
+        27.12716,
+        38.087218,
+        29.094437,
+        39.403327
+      ],
+      "dataVersion": "2026-12-06",
+      "nodeCount": 65658,
+      "edgeCount": 90430,
+      "componentCount": 17,
+      "largestComponentId": 0,
+      "components": [
+        {
+          "id": 0,
+          "nodes": 64539,
+          "edges": 89112,
+          "lengthKm": 16837.373
+        },
+        {
+          "id": 1,
+          "nodes": 530,
+          "edges": 627,
+          "lengthKm": 260.75
+        },
+        {
+          "id": 2,
+          "nodes": 72,
+          "edges": 83,
+          "lengthKm": 49.462
+        },
+        {
+          "id": 3,
+          "nodes": 56,
+          "edges": 56,
+          "lengthKm": 32.387
+        },
+        {
+          "id": 4,
+          "nodes": 21,
+          "edges": 20,
+          "lengthKm": 25.818
+        },
+        {
+          "id": 5,
+          "nodes": 66,
+          "edges": 83,
+          "lengthKm": 18.172
+        },
+        {
+          "id": 6,
+          "nodes": 31,
+          "edges": 32,
+          "lengthKm": 17.797
+        },
+        {
+          "id": 7,
+          "nodes": 72,
+          "edges": 100,
+          "lengthKm": 15.633
+        },
+        {
+          "id": 8,
+          "nodes": 35,
+          "edges": 36,
+          "lengthKm": 15.09
+        },
+        {
+          "id": 9,
+          "nodes": 34,
+          "edges": 37,
+          "lengthKm": 13.717
+        },
+        {
+          "id": 10,
+          "nodes": 20,
+          "edges": 21,
+          "lengthKm": 12.476
+        },
+        {
+          "id": 11,
+          "nodes": 46,
+          "edges": 64,
+          "lengthKm": 9.243
+        },
+        {
+          "id": 12,
+          "nodes": 43,
+          "edges": 51,
+          "lengthKm": 9.166
+        },
+        {
+          "id": 13,
+          "nodes": 17,
+          "edges": 25,
+          "lengthKm": 8.102
+        },
+        {
+          "id": 14,
+          "nodes": 26,
+          "edges": 29,
+          "lengthKm": 8.042
+        },
+        {
+          "id": 15,
+          "nodes": 22,
+          "edges": 22,
+          "lengthKm": 7.625
+        },
+        {
+          "id": 16,
+          "nodes": 28,
+          "edges": 32,
+          "lengthKm": 5.588
+        }
+      ]
+    },
+    {
+      "code": "TR-46",
+      "plate": 46,
+      "nameTr": "Kahramanmaraş",
+      "nameEn": "Kahramanmaras",
+      "file": "tr-46-kahramanmaras.ogpx",
+      "bytes": 7462021,
+      "sha256": "ce79af8c20b78f01c48df5aa71a413625bd1fb3e4875a7b603185139b19cef0e",
+      "bbox": [
+        36.204669,
+        37.19628,
+        37.7228,
+        38.58311
+      ],
+      "dataVersion": "2026-12-06",
+      "nodeCount": 93882,
+      "edgeCount": 118716,
+      "componentCount": 13,
+      "largestComponentId": 0,
+      "components": [
+        {
+          "id": 0,
+          "nodes": 92169,
+          "edges": 116528,
+          "lengthKm": 23948.966
+        },
+        {
+          "id": 1,
+          "nodes": 874,
+          "edges": 1183,
+          "lengthKm": 163.949
+        },
+        {
+          "id": 2,
+          "nodes": 122,
+          "edges": 136,
+          "lengthKm": 59.467
+        },
+        {
+          "id": 3,
+          "nodes": 152,
+          "edges": 177,
+          "lengthKm": 57.46
+        },
+        {
+          "id": 4,
+          "nodes": 240,
+          "edges": 320,
+          "lengthKm": 47.783
+        },
+        {
+          "id": 5,
+          "nodes": 66,
+          "edges": 75,
+          "lengthKm": 29.787
+        },
+        {
+          "id": 6,
+          "nodes": 57,
+          "edges": 59,
+          "lengthKm": 18.922
+        },
+        {
+          "id": 7,
+          "nodes": 38,
+          "edges": 53,
+          "lengthKm": 10.371
+        },
+        {
+          "id": 8,
+          "nodes": 29,
+          "edges": 34,
+          "lengthKm": 9.048
+        },
+        {
+          "id": 9,
+          "nodes": 72,
+          "edges": 82,
+          "lengthKm": 6.248
+        },
+        {
+          "id": 10,
+          "nodes": 19,
+          "edges": 20,
+          "lengthKm": 5.633
+        },
+        {
+          "id": 11,
+          "nodes": 23,
+          "edges": 29,
+          "lengthKm": 5.402
+        },
+        {
+          "id": 12,
+          "nodes": 21,
+          "edges": 20,
+          "lengthKm": 5.319
+        }
+      ]
+    },
+    {
+      "code": "TR-47",
+      "plate": 47,
+      "nameTr": "Mardin",
+      "nameEn": "Mardin",
+      "file": "tr-47-mardin.ogpx",
+      "bytes": 2003277,
+      "sha256": "f3fd829537cb129a0d84865f9c2994390ab822edc66817819c298016c22b63ff",
+      "bbox": [
+        39.884126,
+        36.915145,
+        41.878426,
+        37.738531
+      ],
+      "dataVersion": "2026-12-06",
+      "nodeCount": 24001,
+      "edgeCount": 31677,
+      "componentCount": 8,
+      "largestComponentId": 0,
+      "components": [
+        {
+          "id": 0,
+          "nodes": 23514,
+          "edges": 31079,
+          "lengthKm": 7651.432
+        },
+        {
+          "id": 1,
+          "nodes": 149,
+          "edges": 161,
+          "lengthKm": 79.432
+        },
+        {
+          "id": 2,
+          "nodes": 122,
+          "edges": 183,
+          "lengthKm": 34.479
+        },
+        {
+          "id": 3,
+          "nodes": 29,
+          "edges": 31,
+          "lengthKm": 25.517
+        },
+        {
+          "id": 4,
+          "nodes": 49,
+          "edges": 57,
+          "lengthKm": 25.005
+        },
+        {
+          "id": 5,
+          "nodes": 39,
+          "edges": 45,
+          "lengthKm": 10.366
+        },
+        {
+          "id": 6,
+          "nodes": 63,
+          "edges": 82,
+          "lengthKm": 7.519
+        },
+        {
+          "id": 7,
+          "nodes": 36,
+          "edges": 39,
+          "lengthKm": 5.49
+        }
+      ]
+    },
+    {
+      "code": "TR-48",
+      "plate": 48,
+      "nameTr": "Muğla",
+      "nameEn": "Mugla",
+      "file": "tr-48-mugla.ogpx",
+      "bytes": 6743782,
+      "sha256": "c710c0f9c715ba9099bc8aad0ae22176cbb23a14dfb38f97563adcfdea0092ba",
+      "bbox": [
+        27.225969,
+        36.293009,
+        29.762861,
+        37.574453
+      ],
+      "dataVersion": "2026-12-06",
+      "nodeCount": 80549,
+      "edgeCount": 104163,
+      "componentCount": 25,
+      "largestComponentId": 0,
+      "components": [
+        {
+          "id": 0,
+          "nodes": 61560,
+          "edges": 79982,
+          "lengthKm": 17123.247
+        },
+        {
+          "id": 1,
+          "nodes": 12076,
+          "edges": 15483,
+          "lengthKm": 2362.55
+        },
+        {
+          "id": 2,
+          "nodes": 4125,
+          "edges": 5163,
+          "lengthKm": 965.642
+        },
+        {
+          "id": 3,
+          "nodes": 537,
+          "edges": 690,
+          "lengthKm": 111.287
+        },
+        {
+          "id": 4,
+          "nodes": 431,
+          "edges": 581,
+          "lengthKm": 81.453
+        },
+        {
+          "id": 5,
+          "nodes": 414,
+          "edges": 561,
+          "lengthKm": 61.332
+        },
+        {
+          "id": 6,
+          "nodes": 227,
+          "edges": 290,
+          "lengthKm": 50.578
+        },
+        {
+          "id": 7,
+          "nodes": 32,
+          "edges": 33,
+          "lengthKm": 33.513
+        },
+        {
+          "id": 8,
+          "nodes": 105,
+          "edges": 113,
+          "lengthKm": 30.43
+        },
+        {
+          "id": 9,
+          "nodes": 155,
+          "edges": 191,
+          "lengthKm": 25.124
+        },
+        {
+          "id": 10,
+          "nodes": 56,
+          "edges": 65,
+          "lengthKm": 25.09
+        },
+        {
+          "id": 11,
+          "nodes": 62,
+          "edges": 81,
+          "lengthKm": 23.165
+        },
+        {
+          "id": 12,
+          "nodes": 44,
+          "edges": 47,
+          "lengthKm": 18.992
+        },
+        {
+          "id": 13,
+          "nodes": 112,
+          "edges": 147,
+          "lengthKm": 17.906
+        },
+        {
+          "id": 14,
+          "nodes": 39,
+          "edges": 49,
+          "lengthKm": 14.881
+        },
+        {
+          "id": 15,
+          "nodes": 158,
+          "edges": 199,
+          "lengthKm": 14.775
+        },
+        {
+          "id": 16,
+          "nodes": 47,
+          "edges": 56,
+          "lengthKm": 14.118
+        },
+        {
+          "id": 17,
+          "nodes": 94,
+          "edges": 113,
+          "lengthKm": 9.379
+        },
+        {
+          "id": 18,
+          "nodes": 40,
+          "edges": 49,
+          "lengthKm": 8.961
+        },
+        {
+          "id": 19,
+          "nodes": 24,
+          "edges": 26,
+          "lengthKm": 8.246
+        },
+        {
+          "id": 20,
+          "nodes": 74,
+          "edges": 87,
+          "lengthKm": 7.128
+        },
+        {
+          "id": 21,
+          "nodes": 35,
+          "edges": 41,
+          "lengthKm": 6.464
+        },
+        {
+          "id": 22,
+          "nodes": 36,
+          "edges": 39,
+          "lengthKm": 5.405
+        },
+        {
+          "id": 23,
+          "nodes": 43,
+          "edges": 53,
+          "lengthKm": 5.25
+        },
+        {
+          "id": 24,
+          "nodes": 23,
+          "edges": 24,
+          "lengthKm": 5.108
+        }
+      ]
+    },
+    {
+      "code": "TR-49",
+      "plate": 49,
+      "nameTr": "Muş",
+      "nameEn": "Mus",
+      "file": "tr-49-mus.ogpx",
+      "bytes": 958023,
+      "sha256": "e21bc153520d38da1fbe56b2507dad7989ff47c108686f9811c400587dd624d6",
+      "bbox": [
+        41.112874,
+        38.492669,
+        42.69295,
+        39.502546
+      ],
+      "dataVersion": "2026-12-06",
+      "nodeCount": 10368,
+      "edgeCount": 12699,
+      "componentCount": 11,
+      "largestComponentId": 0,
+      "components": [
+        {
+          "id": 0,
+          "nodes": 7401,
+          "edges": 8987,
+          "lengthKm": 3685.539
+        },
+        {
+          "id": 1,
+          "nodes": 2430,
+          "edges": 3098,
+          "lengthKm": 779.109
+        },
+        {
+          "id": 2,
+          "nodes": 140,
+          "edges": 163,
+          "lengthKm": 78.904
+        },
+        {
+          "id": 3,
+          "nodes": 120,
+          "edges": 135,
+          "lengthKm": 57.387
+        },
+        {
+          "id": 4,
+          "nodes": 52,
+          "edges": 54,
+          "lengthKm": 40.704
+        },
+        {
+          "id": 5,
+          "nodes": 53,
+          "edges": 60,
+          "lengthKm": 19.674
+        },
+        {
+          "id": 6,
+          "nodes": 62,
+          "edges": 67,
+          "lengthKm": 16.198
+        },
+        {
+          "id": 7,
+          "nodes": 23,
+          "edges": 23,
+          "lengthKm": 13.365
+        },
+        {
+          "id": 8,
+          "nodes": 37,
+          "edges": 49,
+          "lengthKm": 8.534
+        },
+        {
+          "id": 9,
+          "nodes": 29,
+          "edges": 31,
+          "lengthKm": 8.16
+        },
+        {
+          "id": 10,
+          "nodes": 21,
+          "edges": 32,
+          "lengthKm": 6.767
+        }
+      ]
+    },
+    {
+      "code": "TR-50",
+      "plate": 50,
+      "nameTr": "Nevşehir",
+      "nameEn": "Nevsehir",
+      "file": "tr-50-nevsehir.ogpx",
+      "bytes": 2387676,
+      "sha256": "df713e9ba7faaba3f0e8e0da12f7c0010637df4ddf4ffb532037a5a8785a4967",
+      "bbox": [
+        34.241342,
+        38.294026,
+        35.166297,
+        39.362661
+      ],
+      "dataVersion": "2026-12-06",
+      "nodeCount": 29844,
+      "edgeCount": 40404,
+      "componentCount": 5,
+      "largestComponentId": 0,
+      "components": [
+        {
+          "id": 0,
+          "nodes": 29656,
+          "edges": 40152,
+          "lengthKm": 7472.584
+        },
+        {
+          "id": 1,
+          "nodes": 64,
+          "edges": 85,
+          "lengthKm": 22.653
+        },
+        {
+          "id": 2,
+          "nodes": 81,
+          "edges": 119,
+          "lengthKm": 17.372
+        },
+        {
+          "id": 3,
+          "nodes": 23,
+          "edges": 22,
+          "lengthKm": 11.588
+        },
+        {
+          "id": 4,
+          "nodes": 20,
+          "edges": 26,
+          "lengthKm": 5.528
+        }
+      ]
+    },
+    {
+      "code": "TR-51",
+      "plate": 51,
+      "nameTr": "Niğde",
+      "nameEn": "Nigde",
+      "file": "tr-51-nigde.ogpx",
+      "bytes": 2023814,
+      "sha256": "83a6db9abfdaaca3d3f94d6d81a8daca07b213449a2c1132e9a5541449475df0",
+      "bbox": [
+        33.978959,
+        37.369429,
+        35.224017,
+        38.384416
+      ],
+      "dataVersion": "2026-12-06",
+      "nodeCount": 24181,
+      "edgeCount": 32933,
+      "componentCount": 5,
+      "largestComponentId": 0,
+      "components": [
+        {
+          "id": 0,
+          "nodes": 23039,
+          "edges": 31417,
+          "lengthKm": 7095.708
+        },
+        {
+          "id": 1,
+          "nodes": 1032,
+          "edges": 1393,
+          "lengthKm": 368.606
+        },
+        {
+          "id": 2,
+          "nodes": 32,
+          "edges": 40,
+          "lengthKm": 15.992
+        },
+        {
+          "id": 3,
+          "nodes": 47,
+          "edges": 51,
+          "lengthKm": 15.575
+        },
+        {
+          "id": 4,
+          "nodes": 31,
+          "edges": 32,
+          "lengthKm": 12.201
+        }
+      ]
+    },
+    {
+      "code": "TR-52",
+      "plate": 52,
+      "nameTr": "Ordu",
+      "nameEn": "Ordu",
+      "file": "tr-52-ordu.ogpx",
+      "bytes": 4125886,
+      "sha256": "09f33ac5be505ae3bebc50ab46e9bcea0556f4067985c463ffa791c0a6703ac7",
+      "bbox": [
+        36.694336,
+        40.334921,
+        38.115504,
+        41.147506
+      ],
+      "dataVersion": "2026-12-06",
+      "nodeCount": 47562,
+      "edgeCount": 56276,
+      "componentCount": 3,
+      "largestComponentId": 0,
+      "components": [
+        {
+          "id": 0,
+          "nodes": 47488,
+          "edges": 56196,
+          "lengthKm": 15705.702
+        },
+        {
+          "id": 1,
+          "nodes": 41,
+          "edges": 45,
+          "lengthKm": 23.245
+        },
+        {
+          "id": 2,
+          "nodes": 33,
+          "edges": 35,
+          "lengthKm": 16.023
+        }
+      ]
+    },
+    {
+      "code": "TR-53",
+      "plate": 53,
+      "nameTr": "Rize",
+      "nameEn": "Rize",
+      "file": "tr-53-rize.ogpx",
+      "bytes": 1687377,
+      "sha256": "65aab4c315de8bb96f4d759af48c27cafc7f496c35bdfe2bf68ce88db1ceae44",
+      "bbox": [
+        40.33121,
+        40.516922,
+        41.317727,
+        41.309319
+      ],
+      "dataVersion": "2026-12-06",
+      "nodeCount": 19078,
+      "edgeCount": 21520,
+      "componentCount": 5,
+      "largestComponentId": 0,
+      "components": [
+        {
+          "id": 0,
+          "nodes": 17706,
+          "edges": 20040,
+          "lengthKm": 6032.532
+        },
+        {
+          "id": 1,
+          "nodes": 1282,
+          "edges": 1391,
+          "lengthKm": 367.116
+        },
+        {
+          "id": 2,
+          "nodes": 24,
+          "edges": 24,
+          "lengthKm": 8.728
+        },
+        {
+          "id": 3,
+          "nodes": 31,
+          "edges": 31,
+          "lengthKm": 6.17
+        },
+        {
+          "id": 4,
+          "nodes": 35,
+          "edges": 34,
+          "lengthKm": 6.118
+        }
+      ]
+    },
+    {
+      "code": "TR-54",
+      "plate": 54,
+      "nameTr": "Sakarya",
+      "nameEn": "Sakarya",
+      "file": "tr-54-sakarya.ogpx",
+      "bytes": 5011148,
+      "sha256": "9c7a32b77e17bd916be7dcdb9a38771eeca89c03f4b091b57e85cde14d831274",
+      "bbox": [
+        29.973392,
+        40.294779,
+        31.005922,
+        41.173336
+      ],
+      "dataVersion": "2026-12-06",
+      "nodeCount": 66951,
+      "edgeCount": 85239,
+      "componentCount": 4,
+      "largestComponentId": 0,
+      "components": [
+        {
+          "id": 0,
+          "nodes": 66777,
+          "edges": 85031,
+          "lengthKm": 12307.652
+        },
+        {
+          "id": 1,
+          "nodes": 62,
+          "edges": 85,
+          "lengthKm": 20.507
+        },
+        {
+          "id": 2,
+          "nodes": 98,
+          "edges": 102,
+          "lengthKm": 18.399
+        },
+        {
+          "id": 3,
+          "nodes": 14,
+          "edges": 21,
+          "lengthKm": 9.016
+        }
+      ]
+    },
+    {
+      "code": "TR-55",
+      "plate": 55,
+      "nameTr": "Samsun",
+      "nameEn": "Samsun",
+      "file": "tr-55-samsun.ogpx",
+      "bytes": 7048693,
+      "sha256": "63edc93cc8156fb062ec10e3968620b31eb5c480c4544778d468e107b7aa1b0e",
+      "bbox": [
+        34.899799,
+        40.838123,
+        37.162934,
+        41.73764
+      ],
+      "dataVersion": "2026-12-06",
+      "nodeCount": 85683,
+      "edgeCount": 108761,
+      "componentCount": 7,
+      "largestComponentId": 0,
+      "components": [
+        {
+          "id": 0,
+          "nodes": 84939,
+          "edges": 107915,
+          "lengthKm": 24957.16
+        },
+        {
+          "id": 1,
+          "nodes": 481,
+          "edges": 574,
+          "lengthKm": 118.59
+        },
+        {
+          "id": 2,
+          "nodes": 89,
+          "edges": 91,
+          "lengthKm": 42.783
+        },
+        {
+          "id": 3,
+          "nodes": 52,
+          "edges": 53,
+          "lengthKm": 24.343
+        },
+        {
+          "id": 4,
+          "nodes": 65,
+          "edges": 66,
+          "lengthKm": 22.245
+        },
+        {
+          "id": 5,
+          "nodes": 28,
+          "edges": 32,
+          "lengthKm": 7.632
+        },
+        {
+          "id": 6,
+          "nodes": 29,
+          "edges": 30,
+          "lengthKm": 7.266
+        }
+      ]
+    },
+    {
+      "code": "TR-56",
+      "plate": 56,
+      "nameTr": "Siirt",
+      "nameEn": "Siirt",
+      "file": "tr-56-siirt.ogpx",
+      "bytes": 774184,
+      "sha256": "ea5f3504d0d5022441e9012466ecd277cce6505e77bf418534f3d4abb97167fa",
+      "bbox": [
+        41.359352,
+        37.597787,
+        42.854109,
+        38.250209
+      ],
+      "dataVersion": "2026-12-06",
+      "nodeCount": 7661,
+      "edgeCount": 9840,
+      "componentCount": 8,
+      "largestComponentId": 0,
+      "components": [
+        {
+          "id": 0,
+          "nodes": 5120,
+          "edges": 6675,
+          "lengthKm": 2564.714
+        },
+        {
+          "id": 1,
+          "nodes": 2140,
+          "edges": 2656,
+          "lengthKm": 740.985
+        },
+        {
+          "id": 2,
+          "nodes": 96,
+          "edges": 109,
+          "lengthKm": 53.649
+        },
+        {
+          "id": 3,
+          "nodes": 158,
+          "edges": 219,
+          "lengthKm": 28.109
+        },
+        {
+          "id": 4,
+          "nodes": 84,
+          "edges": 100,
+          "lengthKm": 23.56
+        },
+        {
+          "id": 5,
+          "nodes": 21,
+          "edges": 27,
+          "lengthKm": 9.605
+        },
+        {
+          "id": 6,
+          "nodes": 22,
+          "edges": 26,
+          "lengthKm": 9.566
+        },
+        {
+          "id": 7,
+          "nodes": 20,
+          "edges": 28,
+          "lengthKm": 7.067
+        }
+      ]
+    },
+    {
+      "code": "TR-57",
+      "plate": 57,
+      "nameTr": "Sinop",
+      "nameEn": "Sinop",
+      "file": "tr-57-sinop.ogpx",
+      "bytes": 2529565,
+      "sha256": "fe2a2b2f4effffcad623a13cfc98bd1cddd9b0e1e014537ea40e96d6e60bf161",
+      "bbox": [
+        34.232649,
+        41.212864,
+        35.450681,
+        42.097301
+      ],
+      "dataVersion": "2026-12-06",
+      "nodeCount": 28558,
+      "edgeCount": 34047,
+      "componentCount": 7,
+      "largestComponentId": 0,
+      "components": [
+        {
+          "id": 0,
+          "nodes": 28325,
+          "edges": 33795,
+          "lengthKm": 10899.387
+        },
+        {
+          "id": 1,
+          "nodes": 38,
+          "edges": 38,
+          "lengthKm": 19.069
+        },
+        {
+          "id": 2,
+          "nodes": 46,
+          "edges": 49,
+          "lengthKm": 14.861
+        },
+        {
+          "id": 3,
+          "nodes": 34,
+          "edges": 35,
+          "lengthKm": 14.346
+        },
+        {
+          "id": 4,
+          "nodes": 33,
+          "edges": 33,
+          "lengthKm": 13.358
+        },
+        {
+          "id": 5,
+          "nodes": 59,
+          "edges": 74,
+          "lengthKm": 12.479
+        },
+        {
+          "id": 6,
+          "nodes": 23,
+          "edges": 23,
+          "lengthKm": 8.276
+        }
+      ]
+    },
+    {
+      "code": "TR-58",
+      "plate": 58,
+      "nameTr": "Sivas",
+      "nameEn": "Sivas",
+      "file": "tr-58-sivas.ogpx",
+      "bytes": 3918959,
+      "sha256": "51fdd11b993b9ae3a169d629817c91d6aa2e1bbca155f4a153f3a7b6fae93f82",
+      "bbox": [
+        35.856438,
+        38.552481,
+        38.769891,
+        40.510496
+      ],
+      "dataVersion": "2026-12-06",
+      "nodeCount": 41800,
+      "edgeCount": 53964,
+      "componentCount": 45,
+      "largestComponentId": 0,
+      "components": [
+        {
+          "id": 0,
+          "nodes": 38705,
+          "edges": 50352,
+          "lengthKm": 15429.083
+        },
+        {
+          "id": 1,
+          "nodes": 259,
+          "edges": 308,
+          "lengthKm": 190.548
+        },
+        {
+          "id": 2,
+          "nodes": 256,
+          "edges": 306,
+          "lengthKm": 136.932
+        },
+        {
+          "id": 3,
+          "nodes": 459,
+          "edges": 621,
+          "lengthKm": 125.223
+        },
+        {
+          "id": 4,
+          "nodes": 119,
+          "edges": 133,
+          "lengthKm": 100.589
+        },
+        {
+          "id": 5,
+          "nodes": 178,
+          "edges": 221,
+          "lengthKm": 63.529
+        },
+        {
+          "id": 6,
+          "nodes": 100,
+          "edges": 108,
+          "lengthKm": 53.942
+        },
+        {
+          "id": 7,
+          "nodes": 180,
+          "edges": 210,
+          "lengthKm": 48.031
+        },
+        {
+          "id": 8,
+          "nodes": 99,
+          "edges": 113,
+          "lengthKm": 43.881
+        },
+        {
+          "id": 9,
+          "nodes": 77,
+          "edges": 85,
+          "lengthKm": 37.929
+        },
+        {
+          "id": 10,
+          "nodes": 79,
+          "edges": 85,
+          "lengthKm": 37.806
+        },
+        {
+          "id": 11,
+          "nodes": 55,
+          "edges": 57,
+          "lengthKm": 34.393
+        },
+        {
+          "id": 12,
+          "nodes": 65,
+          "edges": 81,
+          "lengthKm": 27.902
+        },
+        {
+          "id": 13,
+          "nodes": 45,
+          "edges": 46,
+          "lengthKm": 27.418
+        },
+        {
+          "id": 14,
+          "nodes": 26,
+          "edges": 26,
+          "lengthKm": 24.951
+        },
+        {
+          "id": 15,
+          "nodes": 58,
+          "edges": 60,
+          "lengthKm": 23.799
+        },
+        {
+          "id": 16,
+          "nodes": 61,
+          "edges": 71,
+          "lengthKm": 23.26
+        },
+        {
+          "id": 17,
+          "nodes": 79,
+          "edges": 87,
+          "lengthKm": 19.895
+        },
+        {
+          "id": 18,
+          "nodes": 46,
+          "edges": 50,
+          "lengthKm": 19.321
+        },
+        {
+          "id": 19,
+          "nodes": 66,
+          "edges": 78,
+          "lengthKm": 18.371
+        },
+        {
+          "id": 20,
+          "nodes": 43,
+          "edges": 47,
+          "lengthKm": 18.084
+        },
+        {
+          "id": 21,
+          "nodes": 39,
+          "edges": 39,
+          "lengthKm": 17.727
+        },
+        {
+          "id": 22,
+          "nodes": 101,
+          "edges": 126,
+          "lengthKm": 17.491
+        },
+        {
+          "id": 23,
+          "nodes": 42,
+          "edges": 42,
+          "lengthKm": 17.406
+        },
+        {
+          "id": 24,
+          "nodes": 45,
+          "edges": 54,
+          "lengthKm": 15.61
+        },
+        {
+          "id": 25,
+          "nodes": 22,
+          "edges": 23,
+          "lengthKm": 15.296
+        },
+        {
+          "id": 26,
+          "nodes": 38,
+          "edges": 42,
+          "lengthKm": 15.125
+        },
+        {
+          "id": 27,
+          "nodes": 30,
+          "edges": 33,
+          "lengthKm": 15.102
+        },
+        {
+          "id": 28,
+          "nodes": 29,
+          "edges": 32,
+          "lengthKm": 14.779
+        },
+        {
+          "id": 29,
+          "nodes": 28,
+          "edges": 27,
+          "lengthKm": 14.124
+        },
+        {
+          "id": 30,
+          "nodes": 25,
+          "edges": 30,
+          "lengthKm": 13.265
+        },
+        {
+          "id": 31,
+          "nodes": 28,
+          "edges": 31,
+          "lengthKm": 11.051
+        },
+        {
+          "id": 32,
+          "nodes": 27,
+          "edges": 32,
+          "lengthKm": 10.62
+        },
+        {
+          "id": 33,
+          "nodes": 22,
+          "edges": 22,
+          "lengthKm": 10.098
+        },
+        {
+          "id": 34,
+          "nodes": 23,
+          "edges": 26,
+          "lengthKm": 8.711
+        },
+        {
+          "id": 35,
+          "nodes": 19,
+          "edges": 20,
+          "lengthKm": 8.675
+        },
+        {
+          "id": 36,
+          "nodes": 28,
+          "edges": 31,
+          "lengthKm": 7.136
+        },
+        {
+          "id": 37,
+          "nodes": 22,
+          "edges": 23,
+          "lengthKm": 7.098
+        },
+        {
+          "id": 38,
+          "nodes": 20,
+          "edges": 20,
+          "lengthKm": 6.822
+        },
+        {
+          "id": 39,
+          "nodes": 42,
+          "edges": 47,
+          "lengthKm": 5.862
+        },
+        {
+          "id": 40,
+          "nodes": 20,
+          "edges": 23,
+          "lengthKm": 5.684
+        },
+        {
+          "id": 41,
+          "nodes": 18,
+          "edges": 20,
+          "lengthKm": 5.524
+        },
+        {
+          "id": 42,
+          "nodes": 22,
+          "edges": 21,
+          "lengthKm": 5.401
+        },
+        {
+          "id": 43,
+          "nodes": 32,
+          "edges": 32,
+          "lengthKm": 5.277
+        },
+        {
+          "id": 44,
+          "nodes": 23,
+          "edges": 23,
+          "lengthKm": 5.021
+        }
+      ]
+    },
+    {
+      "code": "TR-59",
+      "plate": 59,
+      "nameTr": "Tekirdağ",
+      "nameEn": "Tekirdag",
+      "file": "tr-59-tekirdag.ogpx",
+      "bytes": 6635130,
+      "sha256": "9d1827738f0ddf59372b691697e3396f5fbe04c27cc24e1df7dfa71cdf5b2ce5",
+      "bbox": [
+        26.695644,
+        40.540319,
+        28.142713,
+        41.606154
+      ],
+      "dataVersion": "2026-12-06",
+      "nodeCount": 87482,
+      "edgeCount": 116282,
+      "componentCount": 16,
+      "largestComponentId": 0,
+      "components": [
+        {
+          "id": 0,
+          "nodes": 85856,
+          "edges": 114180,
+          "lengthKm": 17648.749
+        },
+        {
+          "id": 1,
+          "nodes": 645,
+          "edges": 902,
+          "lengthKm": 59.365
+        },
+        {
+          "id": 2,
+          "nodes": 106,
+          "edges": 132,
+          "lengthKm": 30.949
+        },
+        {
+          "id": 3,
+          "nodes": 58,
+          "edges": 67,
+          "lengthKm": 22.379
+        },
+        {
+          "id": 4,
+          "nodes": 193,
+          "edges": 278,
+          "lengthKm": 17.65
+        },
+        {
+          "id": 5,
+          "nodes": 26,
+          "edges": 28,
+          "lengthKm": 15.797
+        },
+        {
+          "id": 6,
+          "nodes": 152,
+          "edges": 184,
+          "lengthKm": 15.796
+        },
+        {
+          "id": 7,
+          "nodes": 29,
+          "edges": 29,
+          "lengthKm": 10.449
+        },
+        {
+          "id": 8,
+          "nodes": 65,
+          "edges": 75,
+          "lengthKm": 9.472
+        },
+        {
+          "id": 9,
+          "nodes": 24,
+          "edges": 31,
+          "lengthKm": 8.568
+        },
+        {
+          "id": 10,
+          "nodes": 39,
+          "edges": 40,
+          "lengthKm": 8.386
+        },
+        {
+          "id": 11,
+          "nodes": 26,
+          "edges": 30,
+          "lengthKm": 8.276
+        },
+        {
+          "id": 12,
+          "nodes": 59,
+          "edges": 81,
+          "lengthKm": 7.532
+        },
+        {
+          "id": 13,
+          "nodes": 72,
+          "edges": 80,
+          "lengthKm": 6.829
+        },
+        {
+          "id": 14,
+          "nodes": 73,
+          "edges": 78,
+          "lengthKm": 6.458
+        },
+        {
+          "id": 15,
+          "nodes": 59,
+          "edges": 67,
+          "lengthKm": 5.803
+        }
+      ]
+    },
+    {
+      "code": "TR-60",
+      "plate": 60,
+      "nameTr": "Tokat",
+      "nameEn": "Tokat",
+      "file": "tr-60-tokat.ogpx",
+      "bytes": 3163175,
+      "sha256": "62a8f3ee27b5b3e113ffcd0477bdd30841e764252348901143f09f1d060b186a",
+      "bbox": [
+        35.462811,
+        39.866888,
+        37.61991,
+        40.903737
+      ],
+      "dataVersion": "2026-12-06",
+      "nodeCount": 35917,
+      "edgeCount": 46286,
+      "componentCount": 11,
+      "largestComponentId": 0,
+      "components": [
+        {
+          "id": 0,
+          "nodes": 34992,
+          "edges": 45202,
+          "lengthKm": 11543.066
+        },
+        {
+          "id": 1,
+          "nodes": 307,
+          "edges": 365,
+          "lengthKm": 133.086
+        },
+        {
+          "id": 2,
+          "nodes": 199,
+          "edges": 229,
+          "lengthKm": 35.379
+        },
+        {
+          "id": 3,
+          "nodes": 83,
+          "edges": 99,
+          "lengthKm": 24.018
+        },
+        {
+          "id": 4,
+          "nodes": 170,
+          "edges": 206,
+          "lengthKm": 19.008
+        },
+        {
+          "id": 5,
+          "nodes": 24,
+          "edges": 25,
+          "lengthKm": 16.441
+        },
+        {
+          "id": 6,
+          "nodes": 25,
+          "edges": 26,
+          "lengthKm": 8.349
+        },
+        {
+          "id": 7,
+          "nodes": 39,
+          "edges": 52,
+          "lengthKm": 8.289
+        },
+        {
+          "id": 8,
+          "nodes": 27,
+          "edges": 29,
+          "lengthKm": 8.259
+        },
+        {
+          "id": 9,
+          "nodes": 29,
+          "edges": 30,
+          "lengthKm": 7.802
+        },
+        {
+          "id": 10,
+          "nodes": 22,
+          "edges": 23,
+          "lengthKm": 6.597
+        }
+      ]
+    },
+    {
+      "code": "TR-61",
+      "plate": 61,
+      "nameTr": "Trabzon",
+      "nameEn": "Trabzon",
+      "file": "tr-61-trabzon.ogpx",
+      "bytes": 5533666,
+      "sha256": "ded69fc933f15aa44f9b560e1d6b2b15eefc3786e0dccc0003da8bd15e920f5c",
+      "bbox": [
+        39.127165,
+        40.518675,
+        40.499617,
+        41.106742
+      ],
+      "dataVersion": "2026-12-06",
+      "nodeCount": 66732,
+      "edgeCount": 79411,
+      "componentCount": 8,
+      "largestComponentId": 0,
+      "components": [
+        {
+          "id": 0,
+          "nodes": 65645,
+          "edges": 78158,
+          "lengthKm": 18747.828
+        },
+        {
+          "id": 1,
+          "nodes": 677,
+          "edges": 775,
+          "lengthKm": 156.526
+        },
+        {
+          "id": 2,
+          "nodes": 47,
+          "edges": 46,
+          "lengthKm": 26.122
+        },
+        {
+          "id": 3,
+          "nodes": 57,
+          "edges": 59,
+          "lengthKm": 22.368
+        },
+        {
+          "id": 4,
+          "nodes": 44,
+          "edges": 48,
+          "lengthKm": 19.88
+        },
+        {
+          "id": 5,
+          "nodes": 213,
+          "edges": 262,
+          "lengthKm": 12.58
+        },
+        {
+          "id": 6,
+          "nodes": 23,
+          "edges": 36,
+          "lengthKm": 8.545
+        },
+        {
+          "id": 7,
+          "nodes": 26,
+          "edges": 27,
+          "lengthKm": 6.926
+        }
+      ]
+    },
+    {
+      "code": "TR-62",
+      "plate": 62,
+      "nameTr": "Tunceli",
+      "nameEn": "Tunceli",
+      "file": "tr-62-tunceli.ogpx",
+      "bytes": 989891,
+      "sha256": "d94e41447f7e17cbf214a6bf9010ed318edb3939b9b83ab16936154d9e8db658",
+      "bbox": [
+        38.748775,
+        38.76873,
+        40.318253,
+        39.60259
+      ],
+      "dataVersion": "2026-12-06",
+      "nodeCount": 10185,
+      "edgeCount": 11550,
+      "componentCount": 6,
+      "largestComponentId": 0,
+      "components": [
+        {
+          "id": 0,
+          "nodes": 9961,
+          "edges": 11316,
+          "lengthKm": 4236.731
+        },
+        {
+          "id": 1,
+          "nodes": 87,
+          "edges": 88,
+          "lengthKm": 83.881
+        },
+        {
+          "id": 2,
+          "nodes": 76,
+          "edges": 81,
+          "lengthKm": 45.206
+        },
+        {
+          "id": 3,
+          "nodes": 20,
+          "edges": 22,
+          "lengthKm": 22.164
+        },
+        {
+          "id": 4,
+          "nodes": 20,
+          "edges": 20,
+          "lengthKm": 8.548
+        },
+        {
+          "id": 5,
+          "nodes": 21,
+          "edges": 23,
+          "lengthKm": 6.772
+        }
+      ]
+    },
+    {
+      "code": "TR-63",
+      "plate": 63,
+      "nameTr": "Şanlıurfa",
+      "nameEn": "Sanliurfa",
+      "file": "tr-63-sanliurfa.ogpx",
+      "bytes": 6562968,
+      "sha256": "db61e60b6db541f86514cbc6bfc3b7b3261570a61ea15885e55093fe52820e31",
+      "bbox": [
+        37.844652,
+        36.668969,
+        40.234885,
+        38.013288
+      ],
+      "dataVersion": "2026-12-06",
+      "nodeCount": 84983,
+      "edgeCount": 113094,
+      "componentCount": 10,
+      "largestComponentId": 0,
+      "components": [
+        {
+          "id": 0,
+          "nodes": 84392,
+          "edges": 112324,
+          "lengthKm": 26692.792
+        },
+        {
+          "id": 1,
+          "nodes": 294,
+          "edges": 413,
+          "lengthKm": 56.068
+        },
+        {
+          "id": 2,
+          "nodes": 75,
+          "edges": 100,
+          "lengthKm": 25.345
+        },
+        {
+          "id": 3,
+          "nodes": 46,
+          "edges": 48,
+          "lengthKm": 10.734
+        },
+        {
+          "id": 4,
+          "nodes": 29,
+          "edges": 28,
+          "lengthKm": 9.544
+        },
+        {
+          "id": 5,
+          "nodes": 38,
+          "edges": 56,
+          "lengthKm": 8.351
+        },
+        {
+          "id": 6,
+          "nodes": 34,
+          "edges": 37,
+          "lengthKm": 7.109
+        },
+        {
+          "id": 7,
+          "nodes": 28,
+          "edges": 38,
+          "lengthKm": 6.771
+        },
+        {
+          "id": 8,
+          "nodes": 24,
+          "edges": 27,
+          "lengthKm": 6.592
+        },
+        {
+          "id": 9,
+          "nodes": 23,
+          "edges": 23,
+          "lengthKm": 6.573
+        }
+      ]
+    },
+    {
+      "code": "TR-64",
+      "plate": 64,
+      "nameTr": "Uşak",
+      "nameEn": "Usak",
+      "file": "tr-64-usak.ogpx",
+      "bytes": 2117472,
+      "sha256": "43d8c0a939baccc74a30436029e13de55817cc0dfea1f2e041bb5c814d25d74e",
+      "bbox": [
+        28.748152,
+        38.193291,
+        30.023622,
+        38.941278
+      ],
+      "dataVersion": "2026-12-06",
+      "nodeCount": 24875,
+      "edgeCount": 34954,
+      "componentCount": 4,
+      "largestComponentId": 0,
+      "components": [
+        {
+          "id": 0,
+          "nodes": 24549,
+          "edges": 34542,
+          "lengthKm": 7129.513
+        },
+        {
+          "id": 1,
+          "nodes": 191,
+          "edges": 221,
+          "lengthKm": 92.655
+        },
+        {
+          "id": 2,
+          "nodes": 102,
+          "edges": 156,
+          "lengthKm": 26.911
+        },
+        {
+          "id": 3,
+          "nodes": 33,
+          "edges": 35,
+          "lengthKm": 6.312
+        }
+      ]
+    },
+    {
+      "code": "TR-65",
+      "plate": 65,
+      "nameTr": "Van",
+      "nameEn": "Van",
+      "file": "tr-65-van.ogpx",
+      "bytes": 2649650,
+      "sha256": "4b74f32356e0aa3314229d399b7045508161852828584f1a4dadf4f63a46537a",
+      "bbox": [
+        42.669183,
+        37.729168,
+        44.50952,
+        39.367603
+      ],
+      "dataVersion": "2026-12-06",
+      "nodeCount": 30752,
+      "edgeCount": 37914,
+      "componentCount": 39,
+      "largestComponentId": 0,
+      "components": [
+        {
+          "id": 0,
+          "nodes": 19514,
+          "edges": 24897,
+          "lengthKm": 5968.837
+        },
+        {
+          "id": 1,
+          "nodes": 3590,
+          "edges": 4037,
+          "lengthKm": 2274.368
+        },
+        {
+          "id": 2,
+          "nodes": 4187,
+          "edges": 4990,
+          "lengthKm": 1126.225
+        },
+        {
+          "id": 3,
+          "nodes": 1555,
+          "edges": 1814,
+          "lengthKm": 593.467
+        },
+        {
+          "id": 4,
+          "nodes": 215,
+          "edges": 242,
+          "lengthKm": 142.484
+        },
+        {
+          "id": 5,
+          "nodes": 69,
+          "edges": 76,
+          "lengthKm": 56.506
+        },
+        {
+          "id": 6,
+          "nodes": 70,
+          "edges": 75,
+          "lengthKm": 54.581
+        },
+        {
+          "id": 7,
+          "nodes": 76,
+          "edges": 86,
+          "lengthKm": 53.942
+        },
+        {
+          "id": 8,
+          "nodes": 164,
+          "edges": 177,
+          "lengthKm": 37.701
+        },
+        {
+          "id": 9,
+          "nodes": 78,
+          "edges": 91,
+          "lengthKm": 36.889
+        },
+        {
+          "id": 10,
+          "nodes": 56,
+          "edges": 63,
+          "lengthKm": 34.378
+        },
+        {
+          "id": 11,
+          "nodes": 32,
+          "edges": 32,
+          "lengthKm": 33.384
+        },
+        {
+          "id": 12,
+          "nodes": 41,
+          "edges": 41,
+          "lengthKm": 29.633
+        },
+        {
+          "id": 13,
+          "nodes": 55,
+          "edges": 58,
+          "lengthKm": 26.809
+        },
+        {
+          "id": 14,
+          "nodes": 99,
+          "edges": 115,
+          "lengthKm": 23.671
+        },
+        {
+          "id": 15,
+          "nodes": 48,
+          "edges": 51,
+          "lengthKm": 22.656
+        },
+        {
+          "id": 16,
+          "nodes": 116,
+          "edges": 135,
+          "lengthKm": 19.909
+        },
+        {
+          "id": 17,
+          "nodes": 57,
+          "edges": 66,
+          "lengthKm": 18.736
+        },
+        {
+          "id": 18,
+          "nodes": 46,
+          "edges": 53,
+          "lengthKm": 17.298
+        },
+        {
+          "id": 19,
+          "nodes": 24,
+          "edges": 25,
+          "lengthKm": 16.126
+        },
+        {
+          "id": 20,
+          "nodes": 50,
+          "edges": 63,
+          "lengthKm": 14.924
+        },
+        {
+          "id": 21,
+          "nodes": 33,
+          "edges": 41,
+          "lengthKm": 11.732
+        },
+        {
+          "id": 22,
+          "nodes": 52,
+          "edges": 57,
+          "lengthKm": 11.679
+        },
+        {
+          "id": 23,
+          "nodes": 27,
+          "edges": 29,
+          "lengthKm": 11.278
+        },
+        {
+          "id": 24,
+          "nodes": 21,
+          "edges": 21,
+          "lengthKm": 10.829
+        },
+        {
+          "id": 25,
+          "nodes": 73,
+          "edges": 85,
+          "lengthKm": 9.686
+        },
+        {
+          "id": 26,
+          "nodes": 20,
+          "edges": 21,
+          "lengthKm": 9.125
+        },
+        {
+          "id": 27,
+          "nodes": 25,
+          "edges": 26,
+          "lengthKm": 8.84
+        },
+        {
+          "id": 28,
+          "nodes": 16,
+          "edges": 23,
+          "lengthKm": 8.632
+        },
+        {
+          "id": 29,
+          "nodes": 20,
+          "edges": 21,
+          "lengthKm": 8.609
+        },
+        {
+          "id": 30,
+          "nodes": 65,
+          "edges": 84,
+          "lengthKm": 8.166
+        },
+        {
+          "id": 31,
+          "nodes": 41,
+          "edges": 55,
+          "lengthKm": 7.357
+        },
+        {
+          "id": 32,
+          "nodes": 20,
+          "edges": 21,
+          "lengthKm": 7.339
+        },
+        {
+          "id": 33,
+          "nodes": 20,
+          "edges": 23,
+          "lengthKm": 6.952
+        },
+        {
+          "id": 34,
+          "nodes": 26,
+          "edges": 32,
+          "lengthKm": 6.892
+        },
+        {
+          "id": 35,
+          "nodes": 27,
+          "edges": 27,
+          "lengthKm": 6.71
+        },
+        {
+          "id": 36,
+          "nodes": 35,
+          "edges": 45,
+          "lengthKm": 6.61
+        },
+        {
+          "id": 37,
+          "nodes": 68,
+          "edges": 89,
+          "lengthKm": 6.046
+        },
+        {
+          "id": 38,
+          "nodes": 21,
+          "edges": 27,
+          "lengthKm": 5.596
+        }
+      ]
+    },
+    {
+      "code": "TR-66",
+      "plate": 66,
+      "nameTr": "Yozgat",
+      "nameEn": "Yozgat",
+      "file": "tr-66-yozgat.ogpx",
+      "bytes": 2536483,
+      "sha256": "16ed0d7227733919aea30fe14b474fbec7f161fc49d7a273c7750f67da6df243",
+      "bbox": [
+        34.075683,
+        38.990179,
+        36.15842,
+        40.241913
+      ],
+      "dataVersion": "2026-12-06",
+      "nodeCount": 29977,
+      "edgeCount": 39760,
+      "componentCount": 13,
+      "largestComponentId": 0,
+      "components": [
+        {
+          "id": 0,
+          "nodes": 29557,
+          "edges": 39287,
+          "lengthKm": 10003.153
+        },
+        {
+          "id": 1,
+          "nodes": 82,
+          "edges": 98,
+          "lengthKm": 31.903
+        },
+        {
+          "id": 2,
+          "nodes": 62,
+          "edges": 76,
+          "lengthKm": 22.073
+        },
+        {
+          "id": 3,
+          "nodes": 22,
+          "edges": 25,
+          "lengthKm": 17.874
+        },
+        {
+          "id": 4,
+          "nodes": 28,
+          "edges": 28,
+          "lengthKm": 14.478
+        },
+        {
+          "id": 5,
+          "nodes": 23,
+          "edges": 24,
+          "lengthKm": 13.279
+        },
+        {
+          "id": 6,
+          "nodes": 22,
+          "edges": 22,
+          "lengthKm": 7.819
+        },
+        {
+          "id": 7,
+          "nodes": 20,
+          "edges": 24,
+          "lengthKm": 7.769
+        },
+        {
+          "id": 8,
+          "nodes": 29,
+          "edges": 34,
+          "lengthKm": 7.75
+        },
+        {
+          "id": 9,
+          "nodes": 47,
+          "edges": 49,
+          "lengthKm": 5.99
+        },
+        {
+          "id": 10,
+          "nodes": 22,
+          "edges": 23,
+          "lengthKm": 5.909
+        },
+        {
+          "id": 11,
+          "nodes": 19,
+          "edges": 21,
+          "lengthKm": 5.576
+        },
+        {
+          "id": 12,
+          "nodes": 44,
+          "edges": 49,
+          "lengthKm": 5.209
+        }
+      ]
+    },
+    {
+      "code": "TR-67",
+      "plate": 67,
+      "nameTr": "Zonguldak",
+      "nameEn": "Zonguldak",
+      "file": "tr-67-zonguldak.ogpx",
+      "bytes": 1611894,
+      "sha256": "8a37d63bb758d6a1faab100f2c427679a129a1b7d70da0b85da58546bba60d5b",
+      "bbox": [
+        31.350568,
+        41.007105,
+        32.280907,
+        41.584251
+      ],
+      "dataVersion": "2026-12-06",
+      "nodeCount": 18602,
+      "edgeCount": 23058,
+      "componentCount": 4,
+      "largestComponentId": 0,
+      "components": [
+        {
+          "id": 0,
+          "nodes": 18447,
+          "edges": 22883,
+          "lengthKm": 5662.169
+        },
+        {
+          "id": 1,
+          "nodes": 50,
+          "edges": 52,
+          "lengthKm": 63.477
+        },
+        {
+          "id": 2,
+          "nodes": 19,
+          "edges": 20,
+          "lengthKm": 29.758
+        },
+        {
+          "id": 3,
+          "nodes": 86,
+          "edges": 103,
+          "lengthKm": 11.945
+        }
+      ]
+    },
+    {
+      "code": "TR-68",
+      "plate": 68,
+      "nameTr": "Aksaray",
+      "nameEn": "Aksaray",
+      "file": "tr-68-aksaray.ogpx",
+      "bytes": 2878442,
+      "sha256": "f8e829263e2b976151247cb15018d29c60ef51de3723aef9de1c526352a671ff",
+      "bbox": [
+        33.171122,
+        37.978892,
+        34.494038,
+        39.039463
+      ],
+      "dataVersion": "2026-12-06",
+      "nodeCount": 36555,
+      "edgeCount": 51295,
+      "componentCount": 9,
+      "largestComponentId": 0,
+      "components": [
+        {
+          "id": 0,
+          "nodes": 29414,
+          "edges": 41445,
+          "lengthKm": 6747.302
+        },
+        {
+          "id": 1,
+          "nodes": 6873,
+          "edges": 9548,
+          "lengthKm": 2229.645
+        },
+        {
+          "id": 2,
+          "nodes": 79,
+          "edges": 95,
+          "lengthKm": 22.338
+        },
+        {
+          "id": 3,
+          "nodes": 48,
+          "edges": 50,
+          "lengthKm": 20.775
+        },
+        {
+          "id": 4,
+          "nodes": 25,
+          "edges": 26,
+          "lengthKm": 14.291
+        },
+        {
+          "id": 5,
+          "nodes": 20,
+          "edges": 23,
+          "lengthKm": 14.003
+        },
+        {
+          "id": 6,
+          "nodes": 41,
+          "edges": 41,
+          "lengthKm": 11.409
+        },
+        {
+          "id": 7,
+          "nodes": 32,
+          "edges": 38,
+          "lengthKm": 8.158
+        },
+        {
+          "id": 8,
+          "nodes": 23,
+          "edges": 29,
+          "lengthKm": 7.261
+        }
+      ]
+    },
+    {
+      "code": "TR-69",
+      "plate": 69,
+      "nameTr": "Bayburt",
+      "nameEn": "Bayburt",
+      "file": "tr-69-bayburt.ogpx",
+      "bytes": 634057,
+      "sha256": "284b4d735a74962bf3f81ba4b697b6c9eb32afea35aac4d7d2883112b1381827",
+      "bbox": [
+        39.670433,
+        39.953137,
+        40.698386,
+        40.563823
+      ],
+      "dataVersion": "2026-12-06",
+      "nodeCount": 6970,
+      "edgeCount": 8720,
+      "componentCount": 8,
+      "largestComponentId": 0,
+      "components": [
+        {
+          "id": 0,
+          "nodes": 6418,
+          "edges": 8077,
+          "lengthKm": 2570.909
+        },
+        {
+          "id": 1,
+          "nodes": 241,
+          "edges": 271,
+          "lengthKm": 172.934
+        },
+        {
+          "id": 2,
+          "nodes": 41,
+          "edges": 40,
+          "lengthKm": 19.593
+        },
+        {
+          "id": 3,
+          "nodes": 53,
+          "edges": 60,
+          "lengthKm": 19.016
+        },
+        {
+          "id": 4,
+          "nodes": 37,
+          "edges": 42,
+          "lengthKm": 18.455
+        },
+        {
+          "id": 5,
+          "nodes": 25,
+          "edges": 24,
+          "lengthKm": 16.876
+        },
+        {
+          "id": 6,
+          "nodes": 112,
+          "edges": 156,
+          "lengthKm": 12.62
+        },
+        {
+          "id": 7,
+          "nodes": 43,
+          "edges": 50,
+          "lengthKm": 8.37
+        }
+      ]
+    },
+    {
+      "code": "TR-70",
+      "plate": 70,
+      "nameTr": "Karaman",
+      "nameEn": "Karaman",
+      "file": "tr-70-karaman.ogpx",
+      "bytes": 1516195,
+      "sha256": "045c3b19a94579b7347b3596c8c38db4640c47ff843e0e64a50aeae974e50dc4",
+      "bbox": [
+        32.477077,
+        36.439211,
+        34.257118,
+        37.540646
+      ],
+      "dataVersion": "2026-12-06",
+      "nodeCount": 16917,
+      "edgeCount": 23858,
+      "componentCount": 5,
+      "largestComponentId": 0,
+      "components": [
+        {
+          "id": 0,
+          "nodes": 14644,
+          "edges": 20991,
+          "lengthKm": 4535.64
+        },
+        {
+          "id": 1,
+          "nodes": 2125,
+          "edges": 2703,
+          "lengthKm": 1339.134
+        },
+        {
+          "id": 2,
+          "nodes": 94,
+          "edges": 102,
+          "lengthKm": 27.399
+        },
+        {
+          "id": 3,
+          "nodes": 21,
+          "edges": 24,
+          "lengthKm": 17.76
+        },
+        {
+          "id": 4,
+          "nodes": 33,
+          "edges": 38,
+          "lengthKm": 12.598
+        }
+      ]
+    },
+    {
+      "code": "TR-71",
+      "plate": 71,
+      "nameTr": "Kırıkkale",
+      "nameEn": "Kirikkale",
+      "file": "tr-71-kirikkale.ogpx",
+      "bytes": 1487642,
+      "sha256": "721bfd15d0fa02dc7757d5621d0bd70a73ce166abda258896b59eabdaf2d9cea",
+      "bbox": [
+        33.254241,
+        39.398166,
+        34.20172,
+        40.32617
+      ],
+      "dataVersion": "2026-12-06",
+      "nodeCount": 18428,
+      "edgeCount": 25450,
+      "componentCount": 11,
+      "largestComponentId": 0,
+      "components": [
+        {
+          "id": 0,
+          "nodes": 17333,
+          "edges": 24006,
+          "lengthKm": 4060.361
+        },
+        {
+          "id": 1,
+          "nodes": 465,
+          "edges": 616,
+          "lengthKm": 85.85
+        },
+        {
+          "id": 2,
+          "nodes": 230,
+          "edges": 317,
+          "lengthKm": 50.033
+        },
+        {
+          "id": 3,
+          "nodes": 69,
+          "edges": 85,
+          "lengthKm": 41.281
+        },
+        {
+          "id": 4,
+          "nodes": 33,
+          "edges": 43,
+          "lengthKm": 16.066
+        },
+        {
+          "id": 5,
+          "nodes": 54,
+          "edges": 67,
+          "lengthKm": 15.164
+        },
+        {
+          "id": 6,
+          "nodes": 79,
+          "edges": 93,
+          "lengthKm": 14.831
+        },
+        {
+          "id": 7,
+          "nodes": 50,
+          "edges": 77,
+          "lengthKm": 10.484
+        },
+        {
+          "id": 8,
+          "nodes": 31,
+          "edges": 37,
+          "lengthKm": 9.452
+        },
+        {
+          "id": 9,
+          "nodes": 39,
+          "edges": 49,
+          "lengthKm": 9.095
+        },
+        {
+          "id": 10,
+          "nodes": 45,
+          "edges": 60,
+          "lengthKm": 5.702
+        }
+      ]
+    },
+    {
+      "code": "TR-72",
+      "plate": 72,
+      "nameTr": "Batman",
+      "nameEn": "Batman",
+      "file": "tr-72-batman.ogpx",
+      "bytes": 1973539,
+      "sha256": "395fde104e6b4fc4650b95f04aa6f68082d7a2386df56cbdeab8f245e5b08aff",
+      "bbox": [
+        40.992749,
+        37.496743,
+        41.802482,
+        38.507683
+      ],
+      "dataVersion": "2026-12-06",
+      "nodeCount": 23614,
+      "edgeCount": 32060,
+      "componentCount": 13,
+      "largestComponentId": 0,
+      "components": [
+        {
+          "id": 0,
+          "nodes": 21756,
+          "edges": 29535,
+          "lengthKm": 5611.27
+        },
+        {
+          "id": 1,
+          "nodes": 242,
+          "edges": 277,
+          "lengthKm": 112.941
+        },
+        {
+          "id": 2,
+          "nodes": 190,
+          "edges": 235,
+          "lengthKm": 73.095
+        },
+        {
+          "id": 3,
+          "nodes": 800,
+          "edges": 1189,
+          "lengthKm": 72.748
+        },
+        {
+          "id": 4,
+          "nodes": 86,
+          "edges": 90,
+          "lengthKm": 69.403
+        },
+        {
+          "id": 5,
+          "nodes": 163,
+          "edges": 193,
+          "lengthKm": 20.504
+        },
+        {
+          "id": 6,
+          "nodes": 131,
+          "edges": 204,
+          "lengthKm": 10.563
+        },
+        {
+          "id": 7,
+          "nodes": 27,
+          "edges": 28,
+          "lengthKm": 10.527
+        },
+        {
+          "id": 8,
+          "nodes": 49,
+          "edges": 69,
+          "lengthKm": 8.169
+        },
+        {
+          "id": 9,
+          "nodes": 77,
+          "edges": 113,
+          "lengthKm": 8.055
+        },
+        {
+          "id": 10,
+          "nodes": 48,
+          "edges": 76,
+          "lengthKm": 7.797
+        },
+        {
+          "id": 11,
+          "nodes": 19,
+          "edges": 24,
+          "lengthKm": 6.549
+        },
+        {
+          "id": 12,
+          "nodes": 26,
+          "edges": 27,
+          "lengthKm": 5.377
+        }
+      ]
+    },
+    {
+      "code": "TR-73",
+      "plate": 73,
+      "nameTr": "Şırnak",
+      "nameEn": "Sirnak",
+      "file": "tr-73-sirnak.ogpx",
+      "bytes": 1174995,
+      "sha256": "08d707a7755f879c2c5297ea3a497ee09a024990a6396485a880d047c41b8451",
+      "bbox": [
+        41.546777,
+        37.114499,
+        43.476799,
+        37.753517
+      ],
+      "dataVersion": "2026-12-06",
+      "nodeCount": 12878,
+      "edgeCount": 16673,
+      "componentCount": 8,
+      "largestComponentId": 0,
+      "components": [
+        {
+          "id": 0,
+          "nodes": 9680,
+          "edges": 12609,
+          "lengthKm": 3519.766
+        },
+        {
+          "id": 1,
+          "nodes": 2994,
+          "edges": 3841,
+          "lengthKm": 1138.563
+        },
+        {
+          "id": 2,
+          "nodes": 32,
+          "edges": 31,
+          "lengthKm": 29.74
+        },
+        {
+          "id": 3,
+          "nodes": 25,
+          "edges": 25,
+          "lengthKm": 18.166
+        },
+        {
+          "id": 4,
+          "nodes": 39,
+          "edges": 51,
+          "lengthKm": 17.149
+        },
+        {
+          "id": 5,
+          "nodes": 28,
+          "edges": 30,
+          "lengthKm": 7.401
+        },
+        {
+          "id": 6,
+          "nodes": 45,
+          "edges": 47,
+          "lengthKm": 6.356
+        },
+        {
+          "id": 7,
+          "nodes": 35,
+          "edges": 39,
+          "lengthKm": 5.23
+        }
+      ]
+    },
+    {
+      "code": "TR-74",
+      "plate": 74,
+      "nameTr": "Bartın",
+      "nameEn": "Bartin",
+      "file": "tr-74-bartin.ogpx",
+      "bytes": 965459,
+      "sha256": "d2d67c4da573aafcdef40528d672c7c4ae7dd69bce0814400e9bfa87ca515436",
+      "bbox": [
+        32.116052,
+        41.312105,
+        32.932594,
+        41.847622
+      ],
+      "dataVersion": "2026-12-06",
+      "nodeCount": 11062,
+      "edgeCount": 13399,
+      "componentCount": 3,
+      "largestComponentId": 0,
+      "components": [
+        {
+          "id": 0,
+          "nodes": 10898,
+          "edges": 13194,
+          "lengthKm": 3607.232
+        },
+        {
+          "id": 1,
+          "nodes": 98,
+          "edges": 125,
+          "lengthKm": 8.896
+        },
+        {
+          "id": 2,
+          "nodes": 66,
+          "edges": 80,
+          "lengthKm": 6.888
+        }
+      ]
+    },
+    {
+      "code": "TR-75",
+      "plate": 75,
+      "nameTr": "Ardahan",
+      "nameEn": "Ardahan",
+      "file": "tr-75-ardahan.ogpx",
+      "bytes": 584364,
+      "sha256": "00ed062f4af31c6ed0173703034f0e680bfd253c7442c8a2bf27a2964552f31e",
+      "bbox": [
+        42.330139,
+        40.672505,
+        43.449674,
+        41.592443
+      ],
+      "dataVersion": "2026-12-06",
+      "nodeCount": 6527,
+      "edgeCount": 7824,
+      "componentCount": 10,
+      "largestComponentId": 0,
+      "components": [
+        {
+          "id": 0,
+          "nodes": 4738,
+          "edges": 5686,
+          "lengthKm": 1885.024
+        },
+        {
+          "id": 1,
+          "nodes": 1248,
+          "edges": 1506,
+          "lengthKm": 531.765
+        },
+        {
+          "id": 2,
+          "nodes": 207,
+          "edges": 230,
+          "lengthKm": 90.593
+        },
+        {
+          "id": 3,
+          "nodes": 25,
+          "edges": 25,
+          "lengthKm": 33.875
+        },
+        {
+          "id": 4,
+          "nodes": 97,
+          "edges": 109,
+          "lengthKm": 30.809
+        },
+        {
+          "id": 5,
+          "nodes": 54,
+          "edges": 67,
+          "lengthKm": 15.978
+        },
+        {
+          "id": 6,
+          "nodes": 69,
+          "edges": 100,
+          "lengthKm": 11.628
+        },
+        {
+          "id": 7,
+          "nodes": 27,
+          "edges": 29,
+          "lengthKm": 10.615
+        },
+        {
+          "id": 8,
+          "nodes": 36,
+          "edges": 44,
+          "lengthKm": 5.727
+        },
+        {
+          "id": 9,
+          "nodes": 26,
+          "edges": 28,
+          "lengthKm": 5.43
+        }
+      ]
+    },
+    {
+      "code": "TR-76",
+      "plate": 76,
+      "nameTr": "Iğdır",
+      "nameEn": "Igdir",
+      "file": "tr-76-igdir.ogpx",
+      "bytes": 755237,
+      "sha256": "e1112526839d620af1156b8ab20ca58be4809d453667e25d0019ade4f48ccad4",
+      "bbox": [
+        43.317023,
+        39.629137,
+        44.816598,
+        40.128417
+      ],
+      "dataVersion": "2026-12-06",
+      "nodeCount": 8932,
+      "edgeCount": 11576,
+      "componentCount": 9,
+      "largestComponentId": 0,
+      "components": [
+        {
+          "id": 0,
+          "nodes": 7069,
+          "edges": 9405,
+          "lengthKm": 2372.052
+        },
+        {
+          "id": 1,
+          "nodes": 1220,
+          "edges": 1391,
+          "lengthKm": 708.917
+        },
+        {
+          "id": 2,
+          "nodes": 336,
+          "edges": 410,
+          "lengthKm": 92.623
+        },
+        {
+          "id": 3,
+          "nodes": 158,
+          "edges": 202,
+          "lengthKm": 46.932
+        },
+        {
+          "id": 4,
+          "nodes": 55,
+          "edges": 63,
+          "lengthKm": 17.77
+        },
+        {
+          "id": 5,
+          "nodes": 25,
+          "edges": 26,
+          "lengthKm": 15.997
+        },
+        {
+          "id": 6,
+          "nodes": 27,
+          "edges": 31,
+          "lengthKm": 7.2
+        },
+        {
+          "id": 7,
+          "nodes": 18,
+          "edges": 22,
+          "lengthKm": 7.108
+        },
+        {
+          "id": 8,
+          "nodes": 24,
+          "edges": 26,
+          "lengthKm": 6.051
+        }
+      ]
+    },
+    {
+      "code": "TR-77",
+      "plate": 77,
+      "nameTr": "Yalova",
+      "nameEn": "Yalova",
+      "file": "tr-77-yalova.ogpx",
+      "bytes": 1103582,
+      "sha256": "9e5e060a4e0d2f709dd592e0c627737b05d028f83d1ce3cb93203f662985bcfc",
+      "bbox": [
+        28.781002,
+        40.456577,
+        29.558207,
+        40.740792
+      ],
+      "dataVersion": "2026-12-06",
+      "nodeCount": 14112,
+      "edgeCount": 19078,
+      "componentCount": 5,
+      "largestComponentId": 0,
+      "components": [
+        {
+          "id": 0,
+          "nodes": 13908,
+          "edges": 18811,
+          "lengthKm": 2756.69
+        },
+        {
+          "id": 1,
+          "nodes": 87,
+          "edges": 119,
+          "lengthKm": 13.853
+        },
+        {
+          "id": 2,
+          "nodes": 58,
+          "edges": 81,
+          "lengthKm": 6.685
+        },
+        {
+          "id": 3,
+          "nodes": 28,
+          "edges": 34,
+          "lengthKm": 5.961
+        },
+        {
+          "id": 4,
+          "nodes": 31,
+          "edges": 33,
+          "lengthKm": 5.878
+        }
+      ]
+    },
+    {
+      "code": "TR-78",
+      "plate": 78,
+      "nameTr": "Karabük",
+      "nameEn": "Karabuk",
+      "file": "tr-78-karabuk.ogpx",
+      "bytes": 1236472,
+      "sha256": "38206b0a02aa3f339451ebd036b12cc20793f6c50ca59b0308ca5a8fcc31443c",
+      "bbox": [
+        32.168773,
+        40.836377,
+        33.15168,
+        41.587794
+      ],
+      "dataVersion": "2026-12-06",
+      "nodeCount": 13357,
+      "edgeCount": 17042,
+      "componentCount": 7,
+      "largestComponentId": 0,
+      "components": [
+        {
+          "id": 0,
+          "nodes": 12806,
+          "edges": 16415,
+          "lengthKm": 4675.35
+        },
+        {
+          "id": 1,
+          "nodes": 337,
+          "edges": 377,
+          "lengthKm": 167.451
+        },
+        {
+          "id": 2,
+          "nodes": 62,
+          "edges": 72,
+          "lengthKm": 32.27
+        },
+        {
+          "id": 3,
+          "nodes": 52,
+          "edges": 60,
+          "lengthKm": 22.636
+        },
+        {
+          "id": 4,
+          "nodes": 42,
+          "edges": 42,
+          "lengthKm": 21.425
+        },
+        {
+          "id": 5,
+          "nodes": 21,
+          "edges": 23,
+          "lengthKm": 8.197
+        },
+        {
+          "id": 6,
+          "nodes": 37,
+          "edges": 53,
+          "lengthKm": 6.367
+        }
+      ]
+    },
+    {
+      "code": "TR-79",
+      "plate": 79,
+      "nameTr": "Kilis",
+      "nameEn": "Kilis",
+      "file": "tr-79-kilis.ogpx",
+      "bytes": 1259394,
+      "sha256": "79bd4447410f34649e099323cdbe8f418f45f7a83044010c3d5f5b91ee4e1f57",
+      "bbox": [
+        36.717251,
+        36.632103,
+        37.568544,
+        37.037765
+      ],
+      "dataVersion": "2026-12-06",
+      "nodeCount": 16049,
+      "edgeCount": 20851,
+      "componentCount": 3,
+      "largestComponentId": 0,
+      "components": [
+        {
+          "id": 0,
+          "nodes": 15978,
+          "edges": 20751,
+          "lengthKm": 4234.621
+        },
+        {
+          "id": 1,
+          "nodes": 48,
+          "edges": 76,
+          "lengthKm": 17.459
+        },
+        {
+          "id": 2,
+          "nodes": 23,
+          "edges": 24,
+          "lengthKm": 7.648
+        }
+      ]
+    },
+    {
+      "code": "TR-80",
+      "plate": 80,
+      "nameTr": "Osmaniye",
+      "nameEn": "Osmaniye",
+      "file": "tr-80-osmaniye.ogpx",
+      "bytes": 2278779,
+      "sha256": "186d72cbade4c4f8c15a38a30594cd39d61bc373d5688a8d5800084bc671ad60",
+      "bbox": [
+        35.878912,
+        36.932021,
+        36.699944,
+        37.727131
+      ],
+      "dataVersion": "2026-12-06",
+      "nodeCount": 28334,
+      "edgeCount": 36305,
+      "componentCount": 14,
+      "largestComponentId": 0,
+      "components": [
+        {
+          "id": 0,
+          "nodes": 27177,
+          "edges": 34920,
+          "lengthKm": 6958.646
+        },
+        {
+          "id": 1,
+          "nodes": 573,
+          "edges": 684,
+          "lengthKm": 133.791
+        },
+        {
+          "id": 2,
+          "nodes": 96,
+          "edges": 109,
+          "lengthKm": 40.866
+        },
+        {
+          "id": 3,
+          "nodes": 53,
+          "edges": 58,
+          "lengthKm": 17.401
+        },
+        {
+          "id": 4,
+          "nodes": 52,
+          "edges": 73,
+          "lengthKm": 15.086
+        },
+        {
+          "id": 5,
+          "nodes": 51,
+          "edges": 58,
+          "lengthKm": 13.728
+        },
+        {
+          "id": 6,
+          "nodes": 55,
+          "edges": 57,
+          "lengthKm": 12.784
+        },
+        {
+          "id": 7,
+          "nodes": 106,
+          "edges": 154,
+          "lengthKm": 11.744
+        },
+        {
+          "id": 8,
+          "nodes": 22,
+          "edges": 23,
+          "lengthKm": 10.352
+        },
+        {
+          "id": 9,
+          "nodes": 23,
+          "edges": 23,
+          "lengthKm": 8.586
+        },
+        {
+          "id": 10,
+          "nodes": 24,
+          "edges": 23,
+          "lengthKm": 7.279
+        },
+        {
+          "id": 11,
+          "nodes": 42,
+          "edges": 61,
+          "lengthKm": 6.422
+        },
+        {
+          "id": 12,
+          "nodes": 35,
+          "edges": 35,
+          "lengthKm": 5.42
+        },
+        {
+          "id": 13,
+          "nodes": 25,
+          "edges": 27,
+          "lengthKm": 5.328
+        }
+      ]
+    },
+    {
+      "code": "TR-81",
+      "plate": 81,
+      "nameTr": "Düzce",
+      "nameEn": "Duzce",
+      "file": "tr-81-duzce.ogpx",
+      "bytes": 1808799,
+      "sha256": "72d6c1f4005520ebb2a90c836d17b0f666132015d6abd9b0307390636b8543df",
+      "bbox": [
+        30.835493,
+        40.630012,
+        31.823281,
+        41.10785
+      ],
+      "dataVersion": "2026-12-06",
+      "nodeCount": 22642,
+      "edgeCount": 29184,
+      "componentCount": 2,
+      "largestComponentId": 0,
+      "components": [
+        {
+          "id": 0,
+          "nodes": 22610,
+          "edges": 29139,
+          "lengthKm": 5111.428
+        },
+        {
+          "id": 1,
+          "nodes": 32,
+          "edges": 45,
+          "lengthKm": 5.391
+        }
+      ]
+    }
+  ]
+}
